@@ -1,0 +1,220 @@
+{
+  "snapshot_date": "2026-12-08",
+  "cases": [
+    {
+      "source": "YouMind",
+      "date": "2026-12-04",
+      "creator": "@WasifAI",
+      "url": "https://youmind.com/zh-CN/video-prompts/miniature-christmas-animation-14214",
+      "technique_en": "Macro storytelling with miniature sets",
+      "technique_zh": "微缩场景的近景叙事",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-04",
+      "creator": "@Synthia",
+      "url": "https://youmind.com/zh-CN/video-prompts/tiny-chef-giant-kitchen-animation-14211",
+      "technique_en": "Mixed-media character and environment",
+      "technique_zh": "手绘角色与写实环境的混合",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-04",
+      "creator": "@Meem",
+      "url": "https://youmind.com/zh-CN/video-prompts/rainy-paris-deadpan-comedy-14213",
+      "technique_en": "Continuity between comedy clips",
+      "technique_zh": "喜剧片段之间的动作衔接",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-04",
+      "creator": "@Abkr Sadiq | AI",
+      "url": "https://youmind.com/zh-CN/video-prompts/pixar-starry-night-story-14217",
+      "technique_en": "Staging a warm night scene in vertical animation",
+      "technique_zh": "竖屏动画里的夜景调度",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-04",
+      "creator": "@Sᴀɪʀᴀ",
+      "url": "https://youmind.com/zh-CN/video-prompts/holy-warrior-nun-demon-battle-14212",
+      "technique_en": "Atmospheric lighting in a cathedral interior",
+      "technique_zh": "大教堂内部的氛围布光",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-03",
+      "creator": "@Abkr Sadiq | AI",
+      "url": "https://youmind.com/zh-CN/video-prompts/pixar-family-road-trip-14216",
+      "technique_en": "Vertical animated family storytelling",
+      "technique_zh": "竖屏家庭动画叙事",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-12-03",
+      "creator": "@Meem",
+      "url": "https://youmind.com/zh-CN/video-prompts/coyote-roadrunner-slapsick-14215",
+      "technique_en": "Comic timing in animal motion",
+      "technique_zh": "动物动作的喜剧节奏",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "YouMind",
+      "date": "2026-11-28",
+      "creator": "@Eesha",
+      "url": "https://youmind.com/zh-CN/video-prompts/dubai-dart-chase-sequence-14200",
+      "technique_en": "Following a small object through a scene",
+      "technique_zh": "跟拍场景中的小型运动物体",
+      "status": "2.5 catalog | 2.5 目录"
+    },
+    {
+      "source": "EvoLink",
+      "date": "2026-04-17",
+      "creator": "@ShamsAmin56",
+      "url": "https://x.com/ShamsAmin56/status/2045084636695650511",
+      "technique_en": "Product references for footwear shots",
+      "technique_zh": "用产品参考图约束鞋类镜头",
+      "status": "Historical reference | 历史参考"
+    },
+    {
+      "source": "EvoLink",
+      "date": "2026-04-17",
+      "creator": "@ChaseAIx",
+      "url": "https://x.com/ChaseAIx/status/2045080469533057252",
+      "technique_en": "Story beats for a luggage montage",
+      "technique_zh": "行李产品蒙太奇的节奏",
+      "status": "Historical reference | 历史参考"
+    },
+    {
+      "source": "EvoLink",
+      "date": "2026-04-17",
+      "creator": "@lukasersil",
+      "url": "https://x.com/lukasersil/status/2045070342553493833",
+      "technique_en": "Moving one subject through several environments",
+      "technique_zh": "让同一主体穿过多个环境",
+      "status": "Historical reference | 历史参考"
+    },
+    {
+      "source": "EvoLink",
+      "date": "2026-04-17",
+      "creator": "@MrDasOnX",
+      "url": "https://x.com/MrDasOnX/status/2045065813628186733",
+      "technique_en": "Sunrise sequence as a storyboard",
+      "technique_zh": "用分镜组织日出场景",
+      "status": "Historical reference | 历史参考"
+    },
+    {
+      "source": "EvoLink",
+      "date": "2026-04-17",
+      "creator": "@Lighterkissan33",
+      "url": "https://x.com/Lighterkissan33/status/2045023927412637712",
+      "technique_en": "Blocking and reaction shots in a restaurant",
+      "technique_zh": "餐厅戏的走位与反应镜头",
+      "status": "Historical reference | 历史参考"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "linen-product-reveal",
+      "title_en": "Folded Linen Lamp Reveal",
+      "title_zh": "折叠亚麻灯具展示",
+      "mode": "text-to-video",
+      "aspect": "16:9",
+      "seconds": 8,
+      "prompt_en": "0-3s: Macro upward tilt along the crisp pleats of a plain folded linen table lamp resting on a matte limestone plinth, warm raking morning light revealing raw flax fibers, subtle weave grain, and neat hand-stitched seams. 3-6s: Smooth dolly-out and gentle left arc as the interior bulb warms on, diffusing a soft amber glow through the translucent shade while the lamp silhouette, pleat spacing, and plinth texture stay locked. 6-8s: Camera eases to a dead-stop wide composition with the illuminated lamp anchored on the right third and clean, uncluttered warm-gray wall negative space filling the left two-thirds for an end card.",
+      "prompt_zh": "0-3秒：微距镜头沿素色折叠亚麻台灯的挺括褶皱缓慢上摇，灯具置于哑光石灰岩底座上，清晨柔和侧光勾勒出天然亚麻纤维、细腻织纹与工整缝线。3-6秒：镜头平稳拉远并轻柔向左弧形移动，灯内暖光灯泡渐亮，温润琥珀光晕透过半透明灯罩散开，灯具轮廓、褶皱间距与底座质感保持稳定一致。6-8秒：镜头缓缓定格为宽画幅构图，亮起的台灯稳居右侧三分之一处，左侧三分之二留出干净平整的暖灰色墙面负空间用于片尾字幕。",
+      "check_en": "Verify that the woven linen texture stays sharp during the dolly-out and the left two-thirds remain clean negative space on the final frame.",
+      "check_zh": "检查拉远过程中亚麻织纹是否始终清晰，且终帧左侧三分之二保持干净的留白空间。"
+    },
+    {
+      "id": "commuter-ugc",
+      "title_en": "Compact Umbrella Rain Demo",
+      "title_zh": "便携雨伞实拍演示",
+      "mode": "text-to-video",
+      "aspect": "9:16",
+      "seconds": 8,
+      "prompt_en": "0-2.5s: Casual handheld vertical chest-up shot under a sheltered transit awning on a rainy morning; a single commuter in a matte sage raincoat holds a compact charcoal folded umbrella, natural overcast light and steady distant rain audio, no dialogue. 2.5-5.5s: Camera shifts slightly back as the presenter presses the handle button; the canopy snaps open with a crisp mechanical click and taut nylon pop, flicking stray water droplets while face, coat, and hand grip stay continuous. 5.5-8s: Presenter lifts the open umbrella overhead, steps onto the wet sidewalk, and holds a relaxed smile as rain patters directly onto the taut canopy.",
+      "prompt_zh": "0-2.5秒：雨天清晨车站雨棚下的手持竖屏半身实拍，一名身穿哑光鼠尾草绿雨衣的通勤者手持炭灰色便携折叠伞，自然阴天光线配柔和雨声，无对白。2.5-5.5秒：镜头略微后移，演示者按下手柄按钮，伞面随清脆机械卡扣声与紧绷尼龙弹开声迅速撑开并甩落细小水珠，人物面部、雨衣与握姿保持连贯。5.5-8秒：演示者将伞举过头顶迈向湿润人行道，自然微笑定格，雨滴清晰敲打在紧绷伞面上。",
+      "check_en": "Confirm the umbrella opens in one clean physical motion synced with the mechanical click and rain patter, with zero speech.",
+      "check_zh": "确认雨伞在一次利落的物理动作中撑开，并与卡扣声及雨滴声自然同步，全程无对白。"
+    },
+    {
+      "id": "key-handoff",
+      "title_en": "Railway Kiosk Keyring Handoff",
+      "title_zh": "车站售票亭钥匙扣交接",
+      "mode": "text-to-video",
+      "aspect": "16:9",
+      "seconds": 12,
+      "prompt_en": "0-4s: Medium two-shot across a worn oak railway kiosk counter lit by warm overhead tungsten; a clerk in a navy wool vest picks up a small glazed cobalt ceramic keyring from a brass tray while a traveler in a tan trench coat waits opposite. 4-8s: Slow lateral dolly-in as the clerk extends the keyring across the counter; the traveler's fingers close cleanly around the ceramic tag and brass ring, transferring it smoothly without altering either character's face, wardrobe, or the keyring geometry. 8-12s: Camera settles into a steady hold as the traveler slips the keyring into a coat pocket, nods briefly, and turns slightly toward the platform.",
+      "prompt_zh": "0-4秒：暖色顶灯照亮的木质车站亭柜台双人中景，身穿藏青羊毛背心的店员从黄铜托盘拿起一枚钴蓝釉面陶瓷钥匙扣，对面身穿卡其风衣的旅客静候。4-8秒：镜头缓慢侧推，店员将钥匙扣递过柜台，旅客手指自然捏住陶瓷挂件与铜环完成交接，双方容貌、服饰与钥匙扣形状全程保持一致。8-12秒：镜头平稳停住，旅客将钥匙扣放入口袋，礼貌点头并微微转向站台方向定格。",
+      "check_en": "Verify both characters' faces, clothing, and the cobalt ceramic keyring remain consistent through the handoff without finger or object warping.",
+      "check_zh": "检查交接全程中两位人物的面部、服饰及钴蓝陶瓷钥匙扣是否稳定连贯，无手指或物体畸变。"
+    },
+    {
+      "id": "pottery-match-cut",
+      "title_en": "Potter's Wheel to Streetlamp Puddle",
+      "title_zh": "陶轮到路灯水洼匹配剪辑",
+      "mode": "text-to-video",
+      "aspect": "16:9",
+      "seconds": 8,
+      "prompt_en": "0-4s: Overhead centered top-down shot of a stoneware potter's wheel rotating smoothly clockwise; wet clay walls glisten under warm studio light, concentric slip ridges spinning around a locked center axis. 4-4.2s: Exact geometric match cut preserving the circular radius and dead-center screen alignment. 4.2-8s: Overhead top-down shot of a round amber streetlamp reflected in a dark rain puddle on textured wet asphalt; fine concentric raindrop ripples expand outward as the warm circular reflection flickers softly, settling into a calm centered glowing ring on the final frame.",
+      "prompt_zh": "0-4秒：正俯拍居中镜头，一只粗陶拉坯转盘沿顺时针平稳旋转，湿润陶土壁在暖色工作室灯光下泛着光泽，同心泥纹围绕固定中心轴转动。4-4.2秒：精准几何匹配剪辑，严格保持圆形半径与画面正中对齐。4.2-8秒：正俯拍镜头衔接至湿润沥青路面的深色水洼，其中倒映着一盏圆形琥珀色路灯；细密雨滴激起同心涟漪向外扩散，暖色圆形倒影轻柔闪烁，终帧定格为平静的居中光环。",
+      "check_en": "Check that the circular wheel rim and the reflected streetlamp align in center position and scale across the match cut.",
+      "check_zh": "检查匹配剪辑前后，陶轮圆环与水洼路灯倒影的中心位置和比例是否精准对齐。"
+    },
+    {
+      "id": "train-window-reference",
+      "title_en": "Passing Terrain from Train Window",
+      "title_zh": "参考图列车窗外掠过风景",
+      "mode": "image-to-video",
+      "aspect": "16:9",
+      "seconds": 8,
+      "prompt_en": "0-3s: Begin directly from the supplied reference image, preserving the exact train carriage composition, window frame, seat upholstery, interior lighting, and the seated passenger's identity, posture, and clothing. 3-6s: Locked-off camera with subtle, realistic railcar vibration as pine-covered hills, wooden utility poles, and sunlit meadows glide steadily past the glass; faint reflections drift across the pane while the passenger blinks naturally without shifting position. 6-8s: Maintain the exact interior framing as the exterior scenery opens across a wide valley and distant timber bridge, keeping all interior elements and subject features completely stable on the final frame.",
+      "prompt_zh": "0-3秒：直接基于提供的参考图像开场，完整保留列车车厢构图、窗框结构、座椅材质、车内光线以及落座乘客的身份特征、姿态与衣着。3-6秒：固定机位辅以细腻真实的车厢轻微震动，松林山丘、木质电线杆与阳光草甸沿窗外平稳掠过，玻璃上掠过淡淡反光，乘客自然眨眼但坐姿不变。6-8秒：保持原有车内构图不变，窗外视野展开为开阔山谷与远处木桥，终帧中车内细节与人物特征全程稳定无漂移。",
+      "check_en": "Confirm the carriage layout and passenger identity match the supplied reference image while only the exterior landscape and subtle reflections move.",
+      "check_zh": "确认车厢布局与乘客身份与参考图像保持一致，仅窗外风景与细微玻璃反光自然运动。"
+    },
+    {
+      "id": "glass-workshop-fpv",
+      "title_en": "Stained-Glass Workshop FPV Glide",
+      "title_zh": "彩绘玻璃工坊第一视角穿行",
+      "mode": "text-to-video",
+      "aspect": "16:9",
+      "seconds": 12,
+      "prompt_en": "0-4s: Uncut first-person steadicam glide forward through a quiet sunlit stained-glass workshop, advancing slowly along a timber workbench arranged with amber and cobalt glass sheets, brass shears, and lead came. 4-8s: Camera dips smoothly beneath a low-hanging brass workshop lamp, then banks gently right to clear a wooden drying rack holding leaded glass panels, keeping tools, dust motes, and room geometry physically consistent. 8-12s: Continuous glide straightens and eases to a calm halt facing a finished stained-glass window glowing in late afternoon sun, casting crisp multicolored light patches across the floorboards.",
+      "prompt_zh": "0-4秒：一镜到底的第一人称稳定器前推，穿行于安静的日光彩绘玻璃工坊，沿摆满琥珀与钴蓝玻璃片、黄铜剪与铅条的木质工作台缓缓前行。4-8秒：镜头流畅下潜避开低垂的黄铜吊灯，随后轻柔向右绕过立满嵌铅玻璃板的木质晾架，工具摆放、浮尘与空间结构保持物理连贯。8-12秒：镜头平稳回正并缓停于一扇完工的彩绘玻璃窗前，午后阳光透窗而入，在木地板上投下清晰的彩色光斑。",
+      "check_en": "Verify the camera moves in one continuous uncut path, clearing both the hanging lamp and drying rack cleanly without spatial warping.",
+      "check_zh": "验证镜头为一镜到底的连续运动，流畅避开吊灯与晾架且无空间扭曲。"
+    },
+    {
+      "id": "paper-moon-animation",
+      "title_en": "Paper Moon Over Cardstock Town",
+      "title_zh": "折纸明月升起纸艺小镇",
+      "mode": "text-to-video",
+      "aspect": "16:9",
+      "seconds": 8,
+      "prompt_en": "0-3s: Tactile stop-motion wide shot of a miniature town cut from layered cream, slate, and indigo cardstock; visible paper fibers and crisp practical edge shadows fall across pitched roofs under warm low-angle side lighting. 3-6s: Gentle slow push-in at a deliberate stop-motion cadence as a hand-folded origami crescent moon rises steadily behind the paper skyline, its creased facets catching soft directional light while miniature buildings remain firmly anchored. 6-8s: Motion settles as the folded moon rests centered above the tallest paper spire and layered cardstock clouds shift slightly right, holding a clean storybook final frame.",
+      "prompt_zh": "0-3秒：富有触感的定格动画宽景，展现由米白、青灰与靛蓝卡纸层叠剪裁而成的微缩纸艺小镇，暖色低角度侧光下可见细腻纸纤维与清晰的实拍边缘投影。3-6秒：镜头以克制的定格节奏缓慢推进，一轮手工折叠的纸艺弯月沿纸楼天际线后方稳步升起，折痕切面承接柔和定向光，微缩建筑稳固不动。6-8秒：画面趋于平静，折纸弯月居中悬于最高纸尖顶上方，层叠纸云微微右移，定格为整洁的绘本终帧。",
+      "check_en": "Confirm authentic stop-motion pacing, tactile cardstock grain, and consistent practical edge shadows as the folded moon rises.",
+      "check_zh": "确认画面具备真实的定格节奏、清晰的卡纸纹理，以及弯月升起时一致的实拍边缘阴影。"
+    },
+    {
+      "id": "kitchen-audio-beats",
+      "title_en": "Kettle, Ceramic, and Rain Edit",
+      "title_zh": "水壶陶瓷与雨声节奏剪辑",
+      "mode": "text-to-video",
+      "aspect": "9:16",
+      "seconds": 12,
+      "prompt_en": "0-4s: Tight vertical closeup of a matte steel kettle heating over a low blue gas flame; fine steam curls from the spout as a soft rising kettle whistle builds, cutting cleanly on the peak tone. 4-8s: Crisp cut to a top-down closeup of hot water pouring into a speckled stoneware mug; rich pouring splashes and a clear ceramic clink from a stirred teaspoon align directly with the motion, cutting on the final tap. 8-12s: Clean cut to a quiet side closeup of the steaming mug on a timber sill beside a rain-streaked window; steady rainfall patters softly as steam drifts past the glass in the final frame.",
+      "prompt_zh": "0-4秒：竖屏紧景特写，哑光钢制水壶在蓝色小火上加热，细密蒸汽自壶嘴袅袅升起，轻柔渐强的水壶鸣笛声在最高音处利落切镜。4-8秒：干脆切至俯拍特写，热水注入斑点粗陶杯中，饱满水流声与茶匙轻搅的清脆瓷器碰撞声精准卡点，在最后一声轻敲处切镜。8-12秒：切至安静侧拍特写，冒热气的陶杯置于雨痕玻璃窗旁的木质窗台，细密雨声轻柔敲窗，蒸汽在终帧中缓缓飘散。",
+      "check_en": "Check that each hard cut lands directly on its corresponding kettle whistle, spoon clink, or rainfall audio cue with clean visual continuity.",
+      "check_zh": "检查每次硬切是否精准落在水壶鸣笛、茶匙轻敲与窗外雨声的节点上，且画面衔接干净利落。"
+    }
+  ]
+}
