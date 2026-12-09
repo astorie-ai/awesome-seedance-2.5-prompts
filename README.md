@@ -4,7 +4,7 @@
 
 1,000 published Seedance 2.5 prompt references and 174 historical references. Browse in English or switch to Simplified Chinese.
 
-[Open the case gallery](https://astorie-ai.github.io/awesome-seedance-2.5-prompts/) · [CSV](catalog.csv) · [JSON](catalog.json) · [Historical references](cases/historical.md)
+[Open the case gallery](https://seedance.astorie.ai/) · [CSV](catalog.csv) · [JSON](catalog.json) · [Historical references](cases/historical.md)
 
 Source dates **2026-09-03 – 2026-12-04**
 

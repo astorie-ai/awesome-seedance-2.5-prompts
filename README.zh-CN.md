@@ -4,7 +4,7 @@
 
 1,000 条已发布的 Seedance 2.5 社区案例，另有 174 条历史参考。项目默认英文，可切换到简体中文。
 
-[打开案例图库](https://astorie-ai.github.io/awesome-seedance-2.5-prompts/?lang=zh-CN) · [CSV](catalog.csv) · [JSON](catalog.json) · [历史参考](cases/zh-CN/historical.md)
+[打开案例图库](https://seedance.astorie.ai/?lang=zh-CN) · [CSV](catalog.csv) · [JSON](catalog.json) · [历史参考](cases/zh-CN/historical.md)
 
 来源日期 **2026-09-03 – 2026-12-04**
 

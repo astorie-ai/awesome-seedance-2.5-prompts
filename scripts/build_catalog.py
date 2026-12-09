@@ -7,7 +7,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GALLERY = "https://astorie-ai.github.io/awesome-seedance-2.5-prompts/"
+GALLERY = "https://seedance.astorie.ai/"
 TOPIC_TRANSLATIONS = {
     "Action and adventure": "action",
     "Animation": "animation",
