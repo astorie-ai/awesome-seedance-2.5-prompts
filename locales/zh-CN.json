@@ -1,7 +1,14 @@
 {
   "sourceCategories": {
     "short-film": "短片",
-    "cinematic-showcase": "电影级场景展示"
+    "cinematic-showcase": "电影级场景展示",
+    "vlog": "Vlog / 生活记录",
+    "commercial": "品牌 / 产品广告",
+    "game-trailer": "游戏宣传片 / PV",
+    "tutorial": "讲解 / 教程",
+    "music-video": "音乐视频",
+    "ugc": "UGC / 口播广告",
+    "channel-assets": "频道片头 / 品牌素材"
   },
   "topics": {
     "action": "动作与冒险",
@@ -4060,5 +4067,6 @@
       "title": "电影感旅行时尚短片",
       "category": "生活与 UGC"
     }
-  }
+  },
+  "languageName": "简体中文"
 }

@@ -27,7 +27,17 @@ UPPERCASE_WORDS = {
     "ai", "api", "asmr", "cd", "cgi", "crt", "dv", "fps", "fpv", "gta", "hud",
     "kpop", "led", "logo", "mv", "pov", "sfx", "ugc", "ui", "vfx", "vhs", "vr",
 }
-BASE_TOPICS = {"short-film": "Short film", "cinematic-showcase": "Cinematic showcase"}
+BASE_TOPICS = {
+    "short-film": "Short film",
+    "cinematic-showcase": "Cinematic showcase",
+    "vlog": "Vlog and lifestyle",
+    "commercial": "Brand and product advertising",
+    "game-trailer": "Game trailers and promotional videos",
+    "tutorial": "Explainers and tutorials",
+    "music-video": "Music videos",
+    "ugc": "UGC and talking-head advertising",
+    "channel-assets": "Channel intros and branding assets",
+}
 CATALOG_FIELDS = (
     "id", "title", "source", "source_url", "original_url", "creator", "date", "category",
     "source_category", "model_evidence", "title_source", "detail_verified",
@@ -41,7 +51,8 @@ def write_json(path, value):
 def english_title(url):
     slug = url.rstrip("/").rsplit("/", 1)[-1].rsplit("-", 1)[0]
     words = slug.split("-")
-    return " ".join(word.upper() if word in UPPERCASE_WORDS else word.capitalize() for word in words)
+    title = " ".join(word.upper() if word in UPPERCASE_WORDS else word.capitalize() for word in words)
+    return title.replace("Seedance 2 5", "Seedance 2.5").replace("Seedance 2 0", "Seedance 2.0")
 
 
 def normalize_source_category(label, locale_map):
@@ -115,6 +126,7 @@ def main():
     english = json.loads((ROOT / "locales/en.json").read_text())
     chinese_path = ROOT / "locales/zh-CN.json"
     chinese = json.loads(chinese_path.read_text())
+    chinese_name = chinese["languageName"]
     source_category_map = {label: BASE_TOPICS[key] for key, label in chinese["sourceCategories"].items()}
     entries = catalog["cases"]
     historical = catalog["historical_references"]
@@ -141,10 +153,10 @@ def main():
 
     for locale, config in (
         (english, {"directory": ROOT / "cases", "relativeDirectory": "cases", "query": "",
-                   "readme": ROOT / "README.md", "localeLinks": "**English** · [简体中文](README.zh-CN.md)"}),
+                   "readme": ROOT / "README.md", "localeLinks": f"**English** · [{chinese_name}](README.zh-CN.md)"}),
         (chinese, {"directory": ROOT / "cases/zh-CN", "relativeDirectory": "cases/zh-CN",
                    "query": "?lang=zh-CN", "readme": ROOT / "README.zh-CN.md",
-                   "localeLinks": "[English](README.md) · **简体中文**"}),
+                   "localeLinks": f"[English](README.md) · **{chinese_name}**"}),
     ):
         config["strings"] = locale["strings"]
         rows = localized_cases(entries, locale.get("cases", {}))
