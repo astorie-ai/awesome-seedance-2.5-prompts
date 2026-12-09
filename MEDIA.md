@@ -2,7 +2,7 @@
 
 The gallery resolves preview keys in `media.json` through Astorie's CloudFront domain. The S3 origin is `mqg-assets-prod` in `us-west-2`. Video files belong under `seedance-2.5/videos/`.
 
-Prepare a CSV with `case_id,file,rights_reference` columns. Match each case ID to the catalog and use an H.264 MP4 that Astorie can redistribute. The file path can be relative to the CSV. Keep the inventory and its rights references outside the public repository.
+Prepare a CSV with `case_id,file,rights_reference` columns. Match each case ID to the catalog and use an H.264 MP4 that Astorie can redistribute. Add the optional `clip_number` column for cases with multiple clips. The default is `1`. The file path can be relative to the CSV. Keep the inventory and its rights references outside the public repository.
 
 Run the uploader with AWS CLI credentials for the Astorie profile and `ffprobe`.
 

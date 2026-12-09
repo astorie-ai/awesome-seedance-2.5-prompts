@@ -40,9 +40,13 @@ def verified_assets(file, known):
         identifier = row["case_id"].strip()
         if identifier not in known or not re.fullmatch(r"(?:youmind|x):[0-9]+", identifier):
             raise ValueError(f"Unknown case ID: {identifier}")
-        if identifier in current:
-            raise ValueError(f"Duplicate case ID: {identifier}")
-        current.add(identifier)
+        number = int(row.get("clip_number") or 1)
+        if number < 1:
+            raise ValueError(f"Clip number must be positive for {identifier}")
+        identity = (identifier, number)
+        if identity in current:
+            raise ValueError(f"Duplicate case and clip number: {identifier} / {number}")
+        current.add(identity)
         if not row["rights_reference"].strip():
             raise ValueError(f"Missing rights reference for {identifier}")
         filename = (file.parent / row["file"]).resolve(strict=True)
@@ -54,7 +58,7 @@ def verified_assets(file, known):
         if not any(stream.get("codec_type") == "video" and stream.get("codec_name") == "h264"
                    for stream in info["streams"]):
             raise ValueError(f"Expected H.264 video for {identifier}")
-        yield identifier, filename
+        yield identifier, number, filename
 
 
 def publish(profile, filename, key):
@@ -96,11 +100,15 @@ def main():
     manifest = json.loads(path.read_text())
     if manifest["baseUrl"] != MEDIA_BASE:
         raise ValueError("The manifest points to an unexpected media origin")
-    for identifier, filename in clips:
-        key = f"videos/{identifier.replace(':', '-')}.mp4"
+    for identifier, number, filename in clips:
+        key = f"videos/{identifier.replace(':', '-')}-{number:02}.mp4"
         publish(args.profile, filename, key)
-        manifest["cases"][identifier] = {"key": key}
-        print(f"Verified {identifier}", flush=True)
+        previous = manifest["cases"].get(identifier)
+        existing = previous.get("clips", [previous]) if previous else []
+        assets = {clip["key"]: clip for clip in existing}
+        assets.setdefault(key, {"key": key})
+        manifest["cases"][identifier] = {"clips": [assets[name] for name in sorted(assets)]}
+        print(f"Verified {identifier} clip {number}", flush=True)
     staged = path.with_suffix(".tmp")
     staged.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     staged.replace(path)
