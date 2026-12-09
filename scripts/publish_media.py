@@ -38,7 +38,7 @@ def verified_assets(file, known):
     current = set()
     for row in rows:
         identifier = row["case_id"].strip()
-        if identifier not in known or not re.fullmatch(r"(?:youmind|x):[0-9]+", identifier):
+        if identifier not in known or not re.fullmatch(r"(?:case|archive)-[0-9]+", identifier):
             raise ValueError(f"Unknown case ID: {identifier}")
         number = int(row.get("clip_number") or 1)
         if number < 1:
@@ -101,7 +101,7 @@ def main():
     if manifest["baseUrl"] != MEDIA_BASE:
         raise ValueError("The manifest points to an unexpected media origin")
     for identifier, number, filename in clips:
-        key = f"videos/{identifier.replace(':', '-')}-{number:02}.mp4"
+        key = f"videos/{identifier}-{number:02}.mp4"
         publish(args.profile, filename, key)
         previous = manifest["cases"].get(identifier)
         existing = previous.get("clips", [previous]) if previous else []

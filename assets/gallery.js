@@ -3,7 +3,7 @@ const elements = Object.fromEntries([
   'collection-label', 'collection',
   'result-count', 'cases', 'pagination', 'previous', 'next', 'page-number',
   'repository', 'case-dialog', 'dialog-close', 'case-category', 'case-title',
-  'case-credit', 'case-media', 'case-source', 'english-link', 'chinese-link',
+  'case-credit', 'case-media', 'english-link', 'chinese-link',
 ].map(id => [id, document.getElementById(id)]));
 
 const url = new URL(window.location.href);
@@ -56,8 +56,7 @@ function caseClips(item) {
   if (media.baseUrl !== mediaBase) return [];
   const record = media.cases[item.id];
   if (!record) return [];
-  const prefix = item.id.replace(':', '-');
-  const videoPattern = new RegExp(`^videos/${prefix}(?:-[0-9]+)?\\.mp4$`);
+  const videoPattern = new RegExp(`^videos/${item.id}(?:-[0-9]+)?\\.mp4$`);
   const variants = Array.isArray(record.clips) ? record.clips : [record];
   return variants.filter(clip => videoPattern.test(clip.key)).map(clip => {
     const poster = clip.key.replace(/^videos\//, 'posters/').replace(/\.mp4$/, '.jpg');
@@ -138,7 +137,6 @@ function openCase(item) {
   elements['case-title'].textContent = displayTitle(item);
   elements['case-category'].textContent = displayTopic(item);
   elements['case-credit'].textContent = displayCredit(item);
-  elements['case-source'].href = item.source_url;
   const clips = caseClips(item);
   if (clips.length) {
     const players = clips.map((clip, index) => {
@@ -164,11 +162,22 @@ function openCase(item) {
 }
 
 function openFromHash() {
-  const id = window.location.hash.slice(1);
-  const current = catalog.cases.find(entry => entry.id === id);
-  const historical = catalog.historical_references.find(entry => entry.id === id);
-  const item = current ?? historical;
-  if (item) openCase(item);
+  const fragment = window.location.hash.slice(1);
+  const legacy = fragment.match(/^[a-z]+:([0-9]+)$/i);
+  const currentId = legacy ? `case-${legacy[1]}` : fragment;
+  const archiveId = legacy ? `archive-${legacy[1]}` : fragment;
+  const item = catalog.cases.find(entry => entry.id === currentId)
+    ?? catalog.historical_references.find(entry => entry.id === archiveId);
+  if (item) {
+    if (legacy) history.replaceState(null, '', `#${item.id}`);
+    if (item.id.startsWith('archive-') && elements.collection.value !== 'archive') {
+      elements.collection.value = 'archive';
+      page = 1;
+      setTopics();
+      render();
+    }
+    openCase(item);
+  }
   else if (dialog.open) dialog.close();
   syncLanguageLinks();
 }
@@ -179,7 +188,7 @@ function setLanguage() {
   const copy = {
     heading: 'heading', description: 'description', 'search-label': 'searchLabel',
     'filter-label': 'filterLabel', 'collection-label': 'collectionLabel', previous: 'previous', next: 'next',
-    repository: 'repository', 'dialog-close': 'close', 'case-source': 'sourceLink',
+    repository: 'repository', 'dialog-close': 'close',
   };
   for (const [element, key] of Object.entries(copy)) elements[element].textContent = phrase(key);
   elements.search.placeholder = phrase('searchPlaceholder');
@@ -203,9 +212,6 @@ async function start() {
   setLanguage();
   elements['result-count'].textContent = phrase('loading');
   [catalog, media] = await Promise.all([getJSON('catalog.json'), getJSON('media.json')]);
-  if (catalog.historical_references.some(item => item.id === window.location.hash.slice(1))) {
-    elements.collection.value = 'archive';
-  }
   setTopics();
   elements.collection.addEventListener('change', () => {
     page = 1;

@@ -27,20 +27,8 @@ UPPERCASE_WORDS = {
     "ai", "api", "asmr", "cd", "cgi", "crt", "dv", "fps", "fpv", "gta", "hud",
     "kpop", "led", "logo", "mv", "pov", "sfx", "ugc", "ui", "vfx", "vhs", "vr",
 }
-BASE_TOPICS = {
-    "short-film": "Short film",
-    "cinematic-showcase": "Cinematic showcase",
-    "vlog": "Vlog and lifestyle",
-    "commercial": "Brand and product advertising",
-    "game-trailer": "Game trailers and promotional videos",
-    "tutorial": "Explainers and tutorials",
-    "music-video": "Music videos",
-    "ugc": "UGC and talking-head advertising",
-    "channel-assets": "Channel intros and branding assets",
-}
 CATALOG_FIELDS = (
-    "id", "title", "source", "source_url", "original_url", "creator", "date", "category",
-    "source_category", "model_evidence", "title_source", "detail_verified",
+    "id", "title", "creator", "date", "category", "topic", "detail_verified",
 )
 
 
@@ -55,8 +43,15 @@ def english_title(url):
     return title.replace("Seedance 2 5", "Seedance 2.5").replace("Seedance 2 0", "Seedance 2.0")
 
 
-def normalize_source_category(label, locale_map):
-    return locale_map.get(label, label)
+def public_case(row, prefix):
+    if re.fullmatch(rf"{prefix}-[0-9]+", row["id"]):
+        identifier = row["id"]
+    else:
+        source_number = row["id"].split(":", 1)[-1]
+        if not re.fullmatch(r"[0-9]+", source_number):
+            raise ValueError(f"Invalid source case ID: {row['id']}")
+        identifier = f"{prefix}-{source_number}"
+    return {**{key: row[key] for key in CATALOG_FIELDS if key in row}, "id": identifier}
 
 
 def clean_cell(value):
@@ -71,29 +66,26 @@ def write_case_pages(entries, historical, config):
     for offset in range(0, len(entries), 100):
         page = offset // 100 + 1
         path = config["directory"] / f"{page:02}.md"
-        files = len(entries) // 100
+        files = (len(entries) + 99) // 100
         links = " · ".join(f"[{number:02}]({number:02}.md)" for number in range(1, files + 1))
-        heading = config["strings"]["casePagesTitle"].format(start=offset + 1, end=offset + 100)
-        lines = [f"# {heading}", "", links, "", config["strings"]["caseTable"], "| --- | --- | --- | --- | --- |"]
+        heading = config["strings"]["casePagesTitle"].format(start=offset + 1, end=min(offset + 100, len(entries)))
+        lines = [f"# {heading}", "", links, "", config["strings"]["caseTable"], "| --- | --- | --- | --- |"]
         for row in entries[offset:offset + 100]:
             case_link = f'{GALLERY}{config["query"]}#{row["id"]}'
             lines.append(f'| {row["date"]} | [{clean_cell(row["title"])}]({case_link}) | '
-                         f'{clean_cell(row["creator"])} | {clean_cell(row["category"])} | '
-                         f'[{config["strings"]["sourceLink"]}]({row["source_url"]}) |')
+                         f'{clean_cell(row["creator"])} | {clean_cell(row["category"])} |')
         path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     lines = [f'# {config["strings"]["historicalTitle"]}', "", config["strings"]["historicalIntro"], "",
-             config["strings"]["historicalTable"], "| --- | --- | --- | --- | --- |"]
+             config["strings"]["historicalTable"], "| --- | --- | --- | --- |"]
     for row in historical:
-        source = f'[{row["source"]}]({row["source_url"]})'
-        creator = f'[{clean_cell(row["creator"])}]({row["original_url"]})'
         case_link = f'{GALLERY}{config["query"]}#{row["id"]}'
-        lines.append(f'| {row["date"]} | [{clean_cell(row["title"])}]({case_link}) | {creator} | '
-                     f'{clean_cell(row["category"])} | {source} |')
+        lines.append(f'| {row["date"]} | [{clean_cell(row["title"])}]({case_link}) | '
+                     f'{clean_cell(row["creator"])} | {clean_cell(row["category"])} |')
     (config["directory"] / "historical.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def write_readme(config, cases, historical, catalog):
+def write_readme(config, cases, historical):
     strings = config["strings"]
     locale_links = config["localeLinks"]
     counts = Counter(row["category"] for row in cases)
@@ -104,16 +96,10 @@ def write_readme(config, cases, historical, catalog):
         f' · [{strings["historicalTitle"]}]({config["relativeDirectory"]}/historical.md)', "",
         f'{strings["dateRange"]} **{cases[-1]["date"]} – {cases[0]["date"]}**', "",
         f'## {strings["browseCases"]}', "",
-        " · ".join(f"[{n:02}]({config['relativeDirectory']}/{n:02}.md)" for n in range(1, len(cases) // 100 + 1)),
+        " · ".join(f"[{n:02}]({config['relativeDirectory']}/{n:02}.md)" for n in range(1, (len(cases) + 99) // 100 + 1)),
         "", f'## {strings["topicsHeading"]}', "", strings["topicsTable"], "| --- | ---: |",
         *[f"| {clean_cell(label)} | {count} |" for label, count in counts.most_common()], "",
-        strings["titleProvenance"], "", strings["mediaProvenance"], "",
-        f'## {strings["sourcesHeading"]}', "",
-        "- [YouMind Seedance 2.5](https://youmind.com/zh-CN/seedance-2-5-prompts)",
-        "- [EvoLink Seedance collection](https://github.com/Evolink-AI/awesome-seedance-2.5-prompts)",
-        "- [Astorie Seedance 2.0](https://github.com/astorie-ai/awesome-seedance-2-prompt)",
-        "- [Martini Art Seedance 2.0](https://github.com/MartiniArt/awesome-seedance-2-prompt)",
-        "", strings["historicalCounts"].format(**catalog["counts"]["historical_references"]), "",
+        strings["mediaProvenance"], "",
     ]
     config["readme"].write_text("\n".join(lines), encoding="utf-8")
 
@@ -127,22 +113,35 @@ def main():
     chinese_path = ROOT / "locales/zh-CN.json"
     chinese = json.loads(chinese_path.read_text())
     chinese_name = chinese["languageName"]
-    source_category_map = {label: BASE_TOPICS[key] for key, label in chinese["sourceCategories"].items()}
-    entries = catalog["cases"]
-    historical = catalog["historical_references"]
+    existing_locale = chinese.get("cases", {})
+    entries = []
     localized = {}
-    for row in entries:
-        english_topic = row["category"].split(" / ", 1)[1]
-        topic = TOPIC_TRANSLATIONS[english_topic]
-        localized[row["id"]] = {"title": row["title"], "category": chinese["topics"][topic]}
-        row["title"] = english_title(row["source_url"])
-        row["title_source"] = "url_slug"
-        row["category"] = english_topic
-        row["topic"] = topic
-        row["source_category"] = normalize_source_category(row["source_category"], source_category_map)
-        row["source_categories"] = [normalize_source_category(label, source_category_map)
-                                    for label in row["source_categories"]]
-    assert len(entries) == len(localized) == 1000
+    for row in catalog["cases"]:
+        entry = public_case(row, "case")
+        topic = TOPIC_TRANSLATIONS[row["category"].split(" / ", 1)[-1]]
+        if " / " in row["category"]:
+            entry["category"] = row["category"].split(" / ", 1)[1]
+            entry["title"] = english_title(row["source_url"])
+            chinese_title = row["title"]
+        else:
+            translation = existing_locale.get(row["id"]) or existing_locale[entry["id"]]
+            chinese_title = translation["title"]
+        entry["topic"] = topic
+        localized[entry["id"]] = {"title": chinese_title, "category": chinese["topics"][topic]}
+        entries.append(entry)
+    historical = [public_case(row, "archive") for row in catalog["historical_references"]]
+    if len(entries) != len(localized) or len(historical) != len({row["id"] for row in historical}):
+        raise ValueError("Duplicate case IDs in the source catalog")
+    catalog = {
+        "snapshot_date": catalog["snapshot_date"],
+        "counts": {
+            "cases": len(entries),
+            "detail_pages_verified": sum(entry.get("detail_verified", False) for entry in entries),
+            "historical_references": len(historical),
+        },
+        "cases": entries,
+        "historical_references": historical,
+    }
     chinese["cases"] = localized
     write_json(chinese_path, chinese)
     write_json(ROOT / "catalog.json", catalog)
@@ -161,7 +160,7 @@ def main():
         config["strings"] = locale["strings"]
         rows = localized_cases(entries, locale.get("cases", {}))
         write_case_pages(rows, historical, config)
-        write_readme(config, rows, historical, catalog)
+        write_readme(config, rows, historical)
 
 
 if __name__ == "__main__":

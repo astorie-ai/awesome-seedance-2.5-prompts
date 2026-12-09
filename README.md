@@ -30,15 +30,4 @@ Source dates **2026-09-03 – 2026-12-04**
 | Commercial | 26 |
 | Music and performance | 9 |
 
-English titles are derived from the source URL labels. The Chinese view preserves the source page titles. The original prompt is available through each attribution link.
-
 Available previews play inline from Astorie’s AWS media storage. Cases without a hosted clip display their availability in the gallery.
-
-## Sources
-
-- [YouMind Seedance 2.5](https://youmind.com/zh-CN/seedance-2-5-prompts)
-- [EvoLink Seedance collection](https://github.com/Evolink-AI/awesome-seedance-2.5-prompts)
-- [Astorie Seedance 2.0](https://github.com/astorie-ai/awesome-seedance-2-prompt)
-- [Martini Art Seedance 2.0](https://github.com/MartiniArt/awesome-seedance-2-prompt)
-
-Historical references include 155 from EvoLink and 19 from Astorie and Martini Art.

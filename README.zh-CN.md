@@ -30,15 +30,4 @@
 | 产品与广告 | 26 |
 | 音乐与表演 | 9 |
 
-中文版保留来源页标题。点击条目出处可查看原始提示词。
-
 已托管的视频可在图库中直接播放。其他条目的预览状态会在图库中显示。
-
-## 来源
-
-- [YouMind Seedance 2.5](https://youmind.com/zh-CN/seedance-2-5-prompts)
-- [EvoLink Seedance collection](https://github.com/Evolink-AI/awesome-seedance-2.5-prompts)
-- [Astorie Seedance 2.0](https://github.com/astorie-ai/awesome-seedance-2-prompt)
-- [Martini Art Seedance 2.0](https://github.com/MartiniArt/awesome-seedance-2-prompt)
-
-历史参考包括 EvoLink 的 155 条，以及 Astorie 和 Martini Art 旧库的 19 条。
