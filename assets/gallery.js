@@ -24,7 +24,7 @@ function phrase(key, values = {}) {
 }
 
 async function getJSON(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, { cache: 'no-cache' });
   if (!response.ok) throw new Error(`Unable to load ${path}`);
   return response.json();
 }
