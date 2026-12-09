@@ -1,0 +1,4064 @@
+{
+  "sourceCategories": {
+    "short-film": "短片",
+    "cinematic-showcase": "电影级场景展示"
+  },
+  "topics": {
+    "action": "动作与冒险",
+    "animation": "动画",
+    "comedy": "喜剧",
+    "commercial": "产品与广告",
+    "documentary": "纪实与旅行",
+    "drama": "叙事与剧情",
+    "fantasy": "奇幻与科幻",
+    "food": "美食",
+    "horror": "恐怖与悬疑",
+    "lifestyle": "生活与 UGC",
+    "music": "音乐与表演",
+    "technique": "运镜与特效",
+    "other": "其他"
+  },
+  "strings": {
+    "pageTitle": "Seedance 2.5 提示词库",
+    "heading": "Seedance 2.5 提示词库",
+    "description": "按主题、作者或标题浏览社区视频提示词。",
+    "searchLabel": "搜索案例",
+    "searchPlaceholder": "搜索标题或作者",
+    "filterLabel": "主题",
+    "anyTopic": "全部主题",
+    "count": "{count} 个案例",
+    "empty": "没有符合条件的案例。",
+    "watch": "播放视频",
+    "openCase": "查看案例",
+    "videoUnavailable": "暂无视频预览",
+    "videoError": "视频加载失败。",
+    "sourceLink": "查看提示词出处",
+    "close": "关闭",
+    "previous": "上一页",
+    "next": "下一页",
+    "pageNumber": "第 {page} 页，共 {total} 页",
+    "loading": "正在加载案例…",
+    "loadError": "案例库加载失败，请刷新重试。",
+    "repository": "GitHub 仓库",
+    "casePagesTitle": "Seedance 2.5 案例 {start}–{end}",
+    "caseTable": "| 日期 | 案例 | 作者 | 主题 | 出处 |",
+    "historicalTitle": "历史参考",
+    "historicalIntro": "早期 Seedance 合集的案例。原始内容见对应帖子和仓库。",
+    "historicalTable": "| 日期 | 案例 | 作者与原帖 | 主题 | 合集 |",
+    "repoSummary": "{cases:,} 条已发布的 Seedance 2.5 社区案例，另有 {history} 条历史参考。项目默认英文，可切换到简体中文。",
+    "browseGallery": "打开案例图库",
+    "dateRange": "来源日期",
+    "browseCases": "浏览案例",
+    "topicsHeading": "主题",
+    "topicsTable": "| 主题 | 案例 |",
+    "titleProvenance": "中文版保留来源页标题。点击条目出处可查看原始提示词。",
+    "mediaProvenance": "已托管的视频可在图库中直接播放。其他条目的预览状态会在图库中显示。",
+    "sourcesHeading": "来源",
+    "historicalCounts": "历史参考包括 EvoLink 的 {EvoLink} 条，以及 Astorie 和 Martini Art 旧库的 {Astorie} 条。",
+    "collectionLabel": "合集",
+    "primaryCollection": "Seedance 2.5",
+    "archiveCollection": "历史参考"
+  },
+  "cases": {
+    "youmind:14217": {
+      "title": "皮克斯风格星空之夜故事",
+      "category": "动画"
+    },
+    "youmind:14214": {
+      "title": "微型圣诞夜配送动画",
+      "category": "动画"
+    },
+    "youmind:14212": {
+      "title": "圣战修女 vs 恶魔之战",
+      "category": "动作与冒险"
+    },
+    "youmind:14211": {
+      "title": "微型厨师巨型厨房动画",
+      "category": "动画"
+    },
+    "youmind:14213": {
+      "title": "雨中巴黎的冷面喜剧",
+      "category": "喜剧"
+    },
+    "youmind:14216": {
+      "title": "皮克斯风格家庭公路旅行",
+      "category": "动画"
+    },
+    "youmind:14215": {
+      "title": "郊狼与走鹃的滑稽闹剧",
+      "category": "喜剧"
+    },
+    "youmind:14200": {
+      "title": "迪拜飞镖追逐电影级镜头序列",
+      "category": "动作与冒险"
+    },
+    "youmind:14199": {
+      "title": "金龙拳 vs 魔影爪",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14204": {
+      "title": "Seedance 2.5 Flash 冬季港口动作提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14198": {
+      "title": "绿色与黑色战士超级英雄对决",
+      "category": "动作与冒险"
+    },
+    "youmind:14195": {
+      "title": "雪谷奇幻鹰战",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14196": {
+      "title": "江户时代黑暗奇幻动漫战斗",
+      "category": "动作与冒险"
+    },
+    "youmind:14202": {
+      "title": "黑客帝国风格子弹躲避提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14197": {
+      "title": "僵尸末日武士刀格斗",
+      "category": "动作与冒险"
+    },
+    "youmind:14176": {
+      "title": "巨龙飞行奇幻冒险提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14178": {
+      "title": "旅行 Vlog 三联画生成提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:14201": {
+      "title": "武侠剑斗视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14203": {
+      "title": "Seedance 2.5 Flash 冰封港口逃脱提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14179": {
+      "title": "意念控制兰博基尼组装提示词",
+      "category": "产品与广告"
+    },
+    "youmind:14180": {
+      "title": "创建相同的黑暗角色变体",
+      "category": "运镜与特效"
+    },
+    "youmind:14177": {
+      "title": "黑暗中世纪骑士动画提示词",
+      "category": "动画"
+    },
+    "youmind:14170": {
+      "title": "冬日奇幻柯基故事",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14172": {
+      "title": "Seedance 2.5 Flash 悬崖水晶终章提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14181": {
+      "title": "Seedance 2.5 响指变身硬切匹配视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:14160": {
+      "title": "雪地铁路追逐场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14159": {
+      "title": "庄子鲲鹏视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14158": {
+      "title": "火焰蝴蝶变身提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14157": {
+      "title": "都市奇幻怪兽战斗提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14142": {
+      "title": "电影级巴黎动作场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14141": {
+      "title": "GTA 6 风格游戏玩法视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14156": {
+      "title": "电影级 3D 动画短片提示词",
+      "category": "动画"
+    },
+    "youmind:14149": {
+      "title": "Seedance 2.5 雪地铁路激战提示词",
+      "category": "其他"
+    },
+    "youmind:14145": {
+      "title": "绳艺色彩变形过渡提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:14143": {
+      "title": "沙漠郊狼闹剧喜剧提示词",
+      "category": "喜剧"
+    },
+    "youmind:14144": {
+      "title": "奇幻童话动画提示词",
+      "category": "动画"
+    },
+    "youmind:14147": {
+      "title": "不可能的街头足球射门提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14140": {
+      "title": "皮克斯风格家庭喜剧动画提示词",
+      "category": "动画"
+    },
+    "youmind:14146": {
+      "title": "GTA 6 温馨情侣视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:14161": {
+      "title": "Seedance 2.5 冬季车站场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14127": {
+      "title": "体育馆暗影对决场景",
+      "category": "动作与冒险"
+    },
+    "youmind:14129": {
+      "title": "雨夜城市公寓开场镜头",
+      "category": "生活与 UGC"
+    },
+    "youmind:14125": {
+      "title": "粉色头发街头美食故事",
+      "category": "美食"
+    },
+    "youmind:14130": {
+      "title": "Seedance 2.5 Flash 冬季温泉场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14131": {
+      "title": "浪漫泳池邂逅视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:14128": {
+      "title": "低饱和度星球宇航员场景",
+      "category": "其他"
+    },
+    "youmind:14126": {
+      "title": "雨夜街头超自然动作",
+      "category": "动作与冒险"
+    },
+    "youmind:14099": {
+      "title": "动画萨莫萨街头美食故事",
+      "category": "动画"
+    },
+    "youmind:14108": {
+      "title": "孟加拉国摆渡人的灯笼",
+      "category": "纪实与旅行"
+    },
+    "youmind:14102": {
+      "title": "高端巧克力商业广告",
+      "category": "产品与广告"
+    },
+    "youmind:14117": {
+      "title": "鸭嘴兽追逐动画",
+      "category": "动画"
+    },
+    "youmind:14098": {
+      "title": "与幼龙的奇幻冒险",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14118": {
+      "title": "Seedance 2.5 Flash 冬季牧场动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:14105": {
+      "title": "NeoVO 动画短片提示词",
+      "category": "动画"
+    },
+    "youmind:14097": {
+      "title": "盲眼武术宗师动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:14100": {
+      "title": "暗黑奇幻动漫战斗序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14111": {
+      "title": "GTA 风格犯罪过场视频",
+      "category": "动作与冒险"
+    },
+    "youmind:14109": {
+      "title": "Roblox 风格天气预报",
+      "category": "喜剧"
+    },
+    "youmind:14107": {
+      "title": "岩石穿透冰层提示词",
+      "category": "其他"
+    },
+    "youmind:14116": {
+      "title": "Silat 动作喜剧场景设定",
+      "category": "动作与冒险"
+    },
+    "youmind:14103": {
+      "title": "创意机构对话视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:14112": {
+      "title": "霓虹休息室武术动作",
+      "category": "动作与冒险"
+    },
+    "youmind:14113": {
+      "title": "GTA 加载画面：陨石灾难",
+      "category": "动作与冒险"
+    },
+    "youmind:14101": {
+      "title": "可爱幼儿日常生活动画",
+      "category": "动画"
+    },
+    "youmind:14114": {
+      "title": "拉花艺术特写",
+      "category": "美食"
+    },
+    "youmind:14106": {
+      "title": "火桥动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:14104": {
+      "title": "巨型怪兽入侵城市提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14115": {
+      "title": "无人类地球科幻短片",
+      "category": "纪实与旅行"
+    },
+    "youmind:14110": {
+      "title": "融合武术的科幻动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:14059": {
+      "title": "情感屋顶拥抱短片提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:14056": {
+      "title": "儿童滑板冬季街头视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:14058": {
+      "title": "非洲大草原野生动物追逐视频提示词",
+      "category": "纪实与旅行"
+    },
+    "youmind:14063": {
+      "title": "韩剧《雪夜街头相拥》",
+      "category": "叙事与剧情"
+    },
+    "youmind:14061": {
+      "title": "男孩与云朵友谊短片",
+      "category": "动画"
+    },
+    "youmind:14054": {
+      "title": "圣诞雪花球卖家提示词",
+      "category": "动画"
+    },
+    "youmind:14067": {
+      "title": "情感叙事 3D 动画",
+      "category": "动画"
+    },
+    "youmind:14073": {
+      "title": "好莱坞灾难动作场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14057": {
+      "title": "史诗奇幻沙漠战斗视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14060": {
+      "title": "七种人类情绪面部表情提示词",
+      "category": "其他"
+    },
+    "youmind:14071": {
+      "title": "时代广场 GTA VI 玩家",
+      "category": "其他"
+    },
+    "youmind:14069": {
+      "title": "《卖钢琴》韩剧短片",
+      "category": "叙事与剧情"
+    },
+    "youmind:14066": {
+      "title": "电影感变形转场：雪中女子",
+      "category": "运镜与特效"
+    },
+    "youmind:14065": {
+      "title": "女孩与萤火虫森林动画",
+      "category": "动画"
+    },
+    "youmind:14070": {
+      "title": "西雅图观景台漫步旅游场景",
+      "category": "生活与 UGC"
+    },
+    "youmind:14053": {
+      "title": "海滨浪漫短片提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:14062": {
+      "title": "火山旁听音乐的女性",
+      "category": "音乐与表演"
+    },
+    "youmind:14068": {
+      "title": "父亲节电影感混剪",
+      "category": "其他"
+    },
+    "youmind:14052": {
+      "title": "武术高手空中对决提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14051": {
+      "title": "黑暗骑士屋顶逃脱提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:14055": {
+      "title": "电影感 2D 动画短片提示词",
+      "category": "动画"
+    },
+    "youmind:14072": {
+      "title": "猫咪制作可颂的 CCTV 监控画面",
+      "category": "喜剧"
+    },
+    "youmind:14064": {
+      "title": "少女骑乘巨型白狼奇幻场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14025": {
+      "title": "Seedance 2.5 奢华珠宝广告视频提示词",
+      "category": "产品与广告"
+    },
+    "youmind:14017": {
+      "title": "僵尸惊悚飞机失事提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:14031": {
+      "title": "皮克斯风格家庭喜剧动画",
+      "category": "动画"
+    },
+    "youmind:14023": {
+      "title": "奇幻战士堡垒决战序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14029": {
+      "title": "五友大战海啸",
+      "category": "动作与冒险"
+    },
+    "youmind:14018": {
+      "title": "古船驶向天堂视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:14026": {
+      "title": "勇士与怪物在魔法森林中的对决",
+      "category": "动作与冒险"
+    },
+    "youmind:14030": {
+      "title": "维京人重聚：雪夜电影感",
+      "category": "叙事与剧情"
+    },
+    "youmind:13981": {
+      "title": "科幻太空紧急事件视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13977": {
+      "title": "1988 年韩国火车旅程视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13985": {
+      "title": "韩国超自然动作恐怖场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13986": {
+      "title": "温馨日式咖啡生活方式视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:13979": {
+      "title": "海啸灾难逃生视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13987": {
+      "title": "豪华汽车时尚视频",
+      "category": "产品与广告"
+    },
+    "youmind:13975": {
+      "title": "屋顶武侠奇幻对决",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13978": {
+      "title": "皮克斯风格家庭喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:13983": {
+      "title": "韩式言情剧屋顶场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:13988": {
+      "title": "胖猫相扑获胜病毒式短视频",
+      "category": "喜剧"
+    },
+    "youmind:13984": {
+      "title": "怀旧夏日花园家庭录像",
+      "category": "生活与 UGC"
+    },
+    "youmind:13976": {
+      "title": "波普艺术房间中的 K-Pop 偶像舞蹈",
+      "category": "音乐与表演"
+    },
+    "youmind:13980": {
+      "title": "赛博朋克英雄水漩涡",
+      "category": "动作与冒险"
+    },
+    "youmind:13982": {
+      "title": "雷霆幻影动作电影",
+      "category": "动作与冒险"
+    },
+    "youmind:13973": {
+      "title": "黑暗奇幻战士动作",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13953": {
+      "title": "神圣天使战士奇幻视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13942": {
+      "title": "超自然高中动作视频提示",
+      "category": "动作与冒险"
+    },
+    "youmind:13947": {
+      "title": "韩国高中戏剧场景提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13949": {
+      "title": "韩国超自然恐怖动作序列",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13941": {
+      "title": "赛博朋克城市中的巨型机甲大战",
+      "category": "动作与冒险"
+    },
+    "youmind:13939": {
+      "title": "黑暗奇幻动作场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13940": {
+      "title": "丛林对决：黑豹 vs 爬行类战士",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13956": {
+      "title": "Seedance 2.5 Flash 清酒酿酒厂场景",
+      "category": "美食"
+    },
+    "youmind:13952": {
+      "title": "皮克斯风格父子动画",
+      "category": "动画"
+    },
+    "youmind:13943": {
+      "title": "奢华护肤品广告视频提示词",
+      "category": "产品与广告"
+    },
+    "youmind:13946": {
+      "title": "巴黎红围巾动画视频提示词",
+      "category": "动画"
+    },
+    "youmind:13955": {
+      "title": "电影级动作打斗场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13944": {
+      "title": "武侠竹林 FPV 打斗提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13950": {
+      "title": "情感韩剧浪漫短片",
+      "category": "叙事与剧情"
+    },
+    "youmind:13938": {
+      "title": "厨房场景角色一致性提示词",
+      "category": "美食"
+    },
+    "youmind:13951": {
+      "title": "童话花海时尚大片",
+      "category": "产品与广告"
+    },
+    "youmind:13945": {
+      "title": "情感家庭剧情电影视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13915": {
+      "title": "黑暗奇幻恐怖视觉风格优先提示词结构",
+      "category": "运镜与特效"
+    },
+    "youmind:13909": {
+      "title": "屋顶瑜伽家庭录像风格",
+      "category": "生活与 UGC"
+    },
+    "youmind:13911": {
+      "title": "安第斯神鹰高山史诗",
+      "category": "纪实与旅行"
+    },
+    "youmind:13908": {
+      "title": "地铁咏春打斗静音特效",
+      "category": "动作与冒险"
+    },
+    "youmind:13907": {
+      "title": "未来感智能厨房：鲜鱼变身酥脆鱼条",
+      "category": "产品与广告"
+    },
+    "youmind:13897": {
+      "title": "英勇猫妈妈火场救援",
+      "category": "产品与广告"
+    },
+    "youmind:13906": {
+      "title": "秘密草莓花园动漫",
+      "category": "美食"
+    },
+    "youmind:13904": {
+      "title": "日本乡村清晨生活方式视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:13898": {
+      "title": "温馨厨房蔬菜清洗动画",
+      "category": "动画"
+    },
+    "youmind:13900": {
+      "title": "皮克斯风格婴儿游乐场喜剧",
+      "category": "喜剧"
+    },
+    "youmind:13902": {
+      "title": "韩国街头小吃摊冬夜场景",
+      "category": "美食"
+    },
+    "youmind:13916": {
+      "title": "Seedance 2.5 Flash 提示词：Sakura 与寄居蟹吊舱事故",
+      "category": "其他"
+    },
+    "youmind:13912": {
+      "title": "Seedance 2.5 科幻女战士动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:13895": {
+      "title": "水豚咖啡师单提示词视频",
+      "category": "美食"
+    },
+    "youmind:13899": {
+      "title": "巨型猩猩熔岩泰坦变身提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13910": {
+      "title": "女拳击手慢动作视频提示词第一部分",
+      "category": "动作与冒险"
+    },
+    "youmind:13905": {
+      "title": "拿铁艺术凤凰对比",
+      "category": "美食"
+    },
+    "youmind:13896": {
+      "title": "沙漠饮品 POV 动作镜头",
+      "category": "动作与冒险"
+    },
+    "youmind:13901": {
+      "title": "迷雾庭院中的武侠对决",
+      "category": "动作与冒险"
+    },
+    "youmind:13894": {
+      "title": "颜料爆炸世界构建提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13903": {
+      "title": "韩国医院丧尸恐怖场景序列",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13875": {
+      "title": "神域武者冲击波",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13877": {
+      "title": "僵尸车库卡车逃脱",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13873": {
+      "title": "水彩风动画冰淇淋约会",
+      "category": "动画"
+    },
+    "youmind:13869": {
+      "title": "奇幻战士能量冲击波",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13874": {
+      "title": "摩托车手邂逅黑豹",
+      "category": "动作与冒险"
+    },
+    "youmind:13872": {
+      "title": "鸟群追逐下的屋顶狂奔",
+      "category": "动作与冒险"
+    },
+    "youmind:13876": {
+      "title": "Seedance 2.5 电影感超现实时尚舞蹈 MV 提示词",
+      "category": "音乐与表演"
+    },
+    "youmind:13863": {
+      "title": "皮克斯风格家庭喜剧动画提示词",
+      "category": "喜剧"
+    },
+    "youmind:13878": {
+      "title": "Seedance 2.5 Flash 漩涡村落场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13866": {
+      "title": "月光魔法奇幻视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13870": {
+      "title": "韩剧情感重逢",
+      "category": "叙事与剧情"
+    },
+    "youmind:13871": {
+      "title": "韩国复仇喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13868": {
+      "title": "F1 赛车与战斗机竞速对决",
+      "category": "产品与广告"
+    },
+    "youmind:13849": {
+      "title": "粗糙原始的手机拍摄画面提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13841": {
+      "title": "Seedance 2.5 迷你女孩巧克力冒险",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13846": {
+      "title": "冬季学院打雪仗动漫提示词",
+      "category": "动画"
+    },
+    "youmind:13839": {
+      "title": "战士大战僵尸：等离子爆破",
+      "category": "动作与冒险"
+    },
+    "youmind:13844": {
+      "title": "奇幻战士海洋激战",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13848": {
+      "title": "Seedance 2.5 视频生成导演提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13843": {
+      "title": "小猛犸象泡泡大冒险",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13837": {
+      "title": "学校走廊武术动作",
+      "category": "动作与冒险"
+    },
+    "youmind:13845": {
+      "title": "皮克斯风格奇幻狗狗变身提示词",
+      "category": "动画"
+    },
+    "youmind:13838": {
+      "title": "汽车旅馆僵尸生存恐怖",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13842": {
+      "title": "韩国僵尸医院恐怖",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13840": {
+      "title": "赛博朋克机甲变身战斗",
+      "category": "动作与冒险"
+    },
+    "youmind:13847": {
+      "title": "巨型猫咪模型铁路比例揭秘",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13799": {
+      "title": "超电影感动漫花样滑冰视频提示词",
+      "category": "动画"
+    },
+    "youmind:13808": {
+      "title": "健身房心动 Vlog 提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13796": {
+      "title": "梦幻草地泡泡小屋",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13810": {
+      "title": "中世纪奇幻动作喜剧",
+      "category": "喜剧"
+    },
+    "youmind:13802": {
+      "title": "巨型橙子魔法卧室变身",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13811": {
+      "title": "超现实黑暗奇幻邂逅",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13879": {
+      "title": "Seedance 2.5 Flash 盐村场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13807": {
+      "title": "女战士魔法战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13797": {
+      "title": "皮克斯风格蚊子唱歌",
+      "category": "动画"
+    },
+    "youmind:13806": {
+      "title": "情感剧情短片",
+      "category": "叙事与剧情"
+    },
+    "youmind:13805": {
+      "title": "翡翠混沌女巫暗黑奇幻战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13804": {
+      "title": "地下车站惊悚救援",
+      "category": "动作与冒险"
+    },
+    "youmind:13800": {
+      "title": "皮克斯风格孕妇与幼儿篮球短片",
+      "category": "动画"
+    },
+    "youmind:13809": {
+      "title": "Seedance 2.5 恐怖短片提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13803": {
+      "title": "基于参考图片的向日葵咖啡馆电影级镜头序列",
+      "category": "生活与 UGC"
+    },
+    "youmind:13801": {
+      "title": "黑暗奇幻女巫觉醒：黑翼翱翔于风暴海洋之上",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13749": {
+      "title": "地铁武士刀屠杀打斗场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13759": {
+      "title": "秋日浪漫 3D 动画",
+      "category": "动画"
+    },
+    "youmind:13756": {
+      "title": "复古薄荷绿水壶广告",
+      "category": "产品与广告"
+    },
+    "youmind:13748": {
+      "title": "巨型恐龙发现提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13762": {
+      "title": "闪电与火元素之战",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13758": {
+      "title": "港口紫魔战士",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13751": {
+      "title": "女学生走廊武术对决",
+      "category": "动作与冒险"
+    },
+    "youmind:13760": {
+      "title": "武侠剑舞与龙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13752": {
+      "title": "吃包子的动漫女孩",
+      "category": "动画"
+    },
+    "youmind:13767": {
+      "title": "仙侠喜剧换脸视频",
+      "category": "喜剧"
+    },
+    "youmind:13750": {
+      "title": "演唱会舞台跌倒情感短片",
+      "category": "叙事与剧情"
+    },
+    "youmind:13765": {
+      "title": "与动物共进巴拉特午餐",
+      "category": "美食"
+    },
+    "youmind:13764": {
+      "title": "章鱼在堵车时洗车",
+      "category": "其他"
+    },
+    "youmind:13755": {
+      "title": "难忘的夏日：1997 年的日本",
+      "category": "生活与 UGC"
+    },
+    "youmind:13766": {
+      "title": "一镜到底无人机滑翔",
+      "category": "运镜与特效"
+    },
+    "youmind:13754": {
+      "title": "闪电巨龙剑斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13757": {
+      "title": "哥特式大教堂 Boss 战",
+      "category": "动作与冒险"
+    },
+    "youmind:13753": {
+      "title": "章鱼鱼市喜剧视频",
+      "category": "喜剧"
+    },
+    "youmind:13763": {
+      "title": "韩国街头美食市场动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13701": {
+      "title": "海滩灾难动作喜剧",
+      "category": "喜剧"
+    },
+    "youmind:13714": {
+      "title": "灰烬猎人：生存电影",
+      "category": "动作与冒险"
+    },
+    "youmind:13702": {
+      "title": "电影感农耕影片提示词",
+      "category": "纪实与旅行"
+    },
+    "youmind:13711": {
+      "title": "医院家庭喜剧 3D",
+      "category": "动画"
+    },
+    "youmind:13707": {
+      "title": "冬日街头烤红薯场景",
+      "category": "美食"
+    },
+    "youmind:13712": {
+      "title": "带翼战士对抗怪物军团",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13718": {
+      "title": "Seedance 2.5 灯塔坍塌场景提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13715": {
+      "title": "公主与小龙的友谊",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13710": {
+      "title": "地铁机器人救援剧情",
+      "category": "动作与冒险"
+    },
+    "youmind:13717": {
+      "title": "诸葛亮现代版空城计无人机航拍",
+      "category": "其他"
+    },
+    "youmind:13705": {
+      "title": "奇幻龙救援电影场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13713": {
+      "title": "皮克斯风格子宫内赛车幻想",
+      "category": "动画"
+    },
+    "youmind:13708": {
+      "title": "韩国家庭剧情电影提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13703": {
+      "title": "设计思维视频论文",
+      "category": "纪实与旅行"
+    },
+    "youmind:13698": {
+      "title": "哥特式喜剧妆容变身动画",
+      "category": "喜剧"
+    },
+    "youmind:13704": {
+      "title": "动漫奇幻动作序列",
+      "category": "动画"
+    },
+    "youmind:13700": {
+      "title": "电影级超自然驱魔序列",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13709": {
+      "title": "蓝色能量战士斩裂城堡",
+      "category": "动作与冒险"
+    },
+    "youmind:13719": {
+      "title": "Seedance 2.5 灯塔救援剧情提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13769": {
+      "title": "Seedance 2.5 电影感奇幻动作短片提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13720": {
+      "title": "Seedance 2.5 电影级动作序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13664": {
+      "title": "希腊英雄神殿战斗",
+      "category": "动作与冒险"
+    },
+    "youmind:13667": {
+      "title": "韩国僵尸监狱恐怖",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13665": {
+      "title": "皮克斯风格幼儿互动",
+      "category": "动画"
+    },
+    "youmind:13672": {
+      "title": "Sakura 与 Nagi 的港口场景",
+      "category": "其他"
+    },
+    "youmind:13663": {
+      "title": "商场中庭的 Android 特技",
+      "category": "动作与冒险"
+    },
+    "youmind:13666": {
+      "title": "超写实冬日清晨居家视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13671": {
+      "title": "Seedance 2.5 vs Omni Flash：坤灵茶",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13668": {
+      "title": "好莱坞灾难片轮船场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:13662": {
+      "title": "武士奇幻动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13670": {
+      "title": "Seedance 2.5 电影感角色渲染",
+      "category": "运镜与特效"
+    },
+    "youmind:13643": {
+      "title": "悬索桥坍塌场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13635": {
+      "title": "念力爆发大战僵尸场景",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13630": {
+      "title": "雨天救下小猫咪的暖心故事",
+      "category": "叙事与剧情"
+    },
+    "youmind:13640": {
+      "title": "巫师大战沙漠中的石头傀儡",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13636": {
+      "title": "西部喜剧骑猪场景",
+      "category": "喜剧"
+    },
+    "youmind:13642": {
+      "title": "数据中心建设延时摄影",
+      "category": "纪实与旅行"
+    },
+    "youmind:13632": {
+      "title": "韩国电影悬疑惊悚片电梯场景",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13641": {
+      "title": "韩国惊悚片 CCTV 分身",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13638": {
+      "title": "有趣的医院宝宝爬行场景",
+      "category": "喜剧"
+    },
+    "youmind:13633": {
+      "title": "护肤精华液商业视频提示词",
+      "category": "产品与广告"
+    },
+    "youmind:13634": {
+      "title": "使用 Seedance 2.5 打造电影感奢华时尚大片",
+      "category": "产品与广告"
+    },
+    "youmind:13639": {
+      "title": "迷你面包师的牛角包世界",
+      "category": "美食"
+    },
+    "youmind:13578": {
+      "title": "士兵购物便利店第一人称视角",
+      "category": "喜剧"
+    },
+    "youmind:13584": {
+      "title": "韩国美甲沙龙 Vlog 提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13573": {
+      "title": "金发女子跑道王座奇幻",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13593": {
+      "title": "韩国健身 Vlog：练腿日",
+      "category": "生活与 UGC"
+    },
+    "youmind:13576": {
+      "title": "女子在森林中躲避怪物追击",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13586": {
+      "title": "悲伤情感剧情视频",
+      "category": "叙事与剧情"
+    },
+    "youmind:13574": {
+      "title": "冰火英雄 vs 岩浆怪物",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13637": {
+      "title": "孕妇与网球宝宝喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13598": {
+      "title": "古代执法记录仪视频提示",
+      "category": "动作与冒险"
+    },
+    "youmind:13585": {
+      "title": "Lighthouse Team 动画短片",
+      "category": "动画"
+    },
+    "youmind:13599": {
+      "title": "樱花与落石场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:13588": {
+      "title": "骑士宅邸派对 DV 摄像机风格",
+      "category": "喜剧"
+    },
+    "youmind:13597": {
+      "title": "Seedance 2.5 动漫武术片段提示词",
+      "category": "动画"
+    },
+    "youmind:13596": {
+      "title": "Seedance 2.5 多镜头视频生成提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13590": {
+      "title": "韩式僵尸屋顶追逐战",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13575": {
+      "title": "魁北克老城圣诞 FPV Vlog",
+      "category": "生活与 UGC"
+    },
+    "youmind:13581": {
+      "title": "武士战斗血月 Seedance 2.5",
+      "category": "动作与冒险"
+    },
+    "youmind:13589": {
+      "title": "秘密星球科幻短片",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13587": {
+      "title": "西部枪手动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13580": {
+      "title": "便携式奶昔搅拌机商业广告 Seedance 2.5",
+      "category": "产品与广告"
+    },
+    "youmind:13595": {
+      "title": "韩国复仇喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:13591": {
+      "title": "幼儿置身于充气糖果世界",
+      "category": "生活与 UGC"
+    },
+    "youmind:13583": {
+      "title": "飞车交通逃脱 Seedance 2.5",
+      "category": "动作与冒险"
+    },
+    "youmind:13582": {
+      "title": "超级英雄猫咪万圣节冒险 Seedance 2.5",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13594": {
+      "title": "相亲准备家庭录像",
+      "category": "生活与 UGC"
+    },
+    "youmind:13570": {
+      "title": "复古酒吧动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:13572": {
+      "title": "凤凰与巨龙的奇幻王国",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13592": {
+      "title": "海啸救援电影级视频",
+      "category": "动作与冒险"
+    },
+    "youmind:13577": {
+      "title": "温馨小屋雪夜 Seedance 2.5",
+      "category": "生活与 UGC"
+    },
+    "youmind:13579": {
+      "title": "皮克斯风格飞机喜剧 Seedance 2.5",
+      "category": "喜剧"
+    },
+    "youmind:13569": {
+      "title": "火箭发射与高空跳伞",
+      "category": "动作与冒险"
+    },
+    "youmind:13571": {
+      "title": "奇幻小猫互动视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13545": {
+      "title": "Seedance 2.5 鲸鱼救援场景",
+      "category": "动画"
+    },
+    "youmind:13502": {
+      "title": "哑铃锻炼 Vlog 提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13497": {
+      "title": "棕榈滩航空灾难纪录片",
+      "category": "纪实与旅行"
+    },
+    "youmind:13495": {
+      "title": "云端之上史诗奇幻王国提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13488": {
+      "title": "巨龙飞越中世纪城市电影感视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13507": {
+      "title": "金盘摔跤锦标赛",
+      "category": "动作与冒险"
+    },
+    "youmind:13496": {
+      "title": "科幻床铺升空至大都会",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13505": {
+      "title": "皮克斯风格女婴青蛙帽冒险",
+      "category": "动画"
+    },
+    "youmind:13913": {
+      "title": "Seedance 2.5 女性主义喜剧动作序列",
+      "category": "喜剧"
+    },
+    "youmind:13508": {
+      "title": "面包烤面包机慢动作对比",
+      "category": "美食"
+    },
+    "youmind:13512": {
+      "title": "Seedance 2.5 漂浮房屋场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13513": {
+      "title": "Seedance 2.5 漫画转视频工作流提示词",
+      "category": "动画"
+    },
+    "youmind:13503": {
+      "title": "Ordinary Day 2003 MiniDV 风格提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13490": {
+      "title": "好莱坞浪漫剧情片：屋顶重逢",
+      "category": "叙事与剧情"
+    },
+    "youmind:13511": {
+      "title": "Seedance 2.5 FPV 无人机城市穿梭提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13492": {
+      "title": "优雅女性高级时装秀走廊漫步",
+      "category": "生活与 UGC"
+    },
+    "youmind:13501": {
+      "title": "武士挥剑斩灭风暴",
+      "category": "动作与冒险"
+    },
+    "youmind:13498": {
+      "title": "秋日街头漫步序列",
+      "category": "生活与 UGC"
+    },
+    "youmind:13504": {
+      "title": "史诗级动漫剑战：最后的刀锋",
+      "category": "动画"
+    },
+    "youmind:13489": {
+      "title": "科幻生物泰坦变身序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13499": {
+      "title": "巨型城市街道中的迷你厨师动画",
+      "category": "动画"
+    },
+    "youmind:13491": {
+      "title": "韩式校园动作电影风格人像",
+      "category": "动作与冒险"
+    },
+    "youmind:13493": {
+      "title": "电影感夜晚卧室短片提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13509": {
+      "title": "电影感美食广告提示词",
+      "category": "产品与广告"
+    },
+    "youmind:13510": {
+      "title": "Seedance 2.5 冰钓第一人称视角视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13441": {
+      "title": "怀旧早期 2000 年代家庭录像提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:13447": {
+      "title": "日本忍者武士激战",
+      "category": "动作与冒险"
+    },
+    "youmind:13446": {
+      "title": "韩国女学生超自然复仇",
+      "category": "叙事与剧情"
+    },
+    "youmind:13453": {
+      "title": "篮球超级英雄变身",
+      "category": "动作与冒险"
+    },
+    "youmind:13514": {
+      "title": "浣熊一次性相机东京",
+      "category": "动画"
+    },
+    "youmind:13458": {
+      "title": "LUMA 户外灯具电视广告",
+      "category": "产品与广告"
+    },
+    "youmind:13457": {
+      "title": "Sumi-e 水墨武士动画提示",
+      "category": "动画"
+    },
+    "youmind:13443": {
+      "title": "3D 动画家庭喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13469": {
+      "title": "Seedance 2.5 熊与女孩晒柿子视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13448": {
+      "title": "意大利沿海村庄夜景",
+      "category": "生活与 UGC"
+    },
+    "youmind:13464": {
+      "title": "华沙城市游览视频提示词",
+      "category": "纪实与旅行"
+    },
+    "youmind:13450": {
+      "title": "神秘列车惊悚片段",
+      "category": "叙事与剧情"
+    },
+    "youmind:13444": {
+      "title": "微型火车穿越三明治视频提示词",
+      "category": "美食"
+    },
+    "youmind:13466": {
+      "title": "中国吸血鬼猎人恐怖视频提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13467": {
+      "title": "Seedance/Kling 水果摊贩提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13460": {
+      "title": "韩式丧尸惊悚片分镜序列",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13445": {
+      "title": "奇幻市场小狗变身提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13452": {
+      "title": "韩国僵尸地铁惊悚片",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13455": {
+      "title": "SUV 动作电影漂移场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13465": {
+      "title": "闹鬼糖果店万圣节视频提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13454": {
+      "title": "Pixar 风格医院喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13442": {
+      "title": "韩国地铁动作场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13463": {
+      "title": "韩式动作喜剧《白菜斗士》视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:13449": {
+      "title": "僵尸末日动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:13461": {
+      "title": "女巫魔法战斗视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13459": {
+      "title": "万圣节女巫喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:13378": {
+      "title": "装甲王者之刃风暴",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13494": {
+      "title": "好莱坞风格太空探索预告片",
+      "category": "其他"
+    },
+    "youmind:13451": {
+      "title": "韩国偶像晨间日常 Vlog",
+      "category": "生活与 UGC"
+    },
+    "youmind:13375": {
+      "title": "千禧年初怀旧家庭录像提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13382": {
+      "title": "韩国女生首尔生活方式 Vlog",
+      "category": "生活与 UGC"
+    },
+    "youmind:13393": {
+      "title": "剑术雪战序列",
+      "category": "动作与冒险"
+    },
+    "youmind:13377": {
+      "title": "燃烧的寺庙：日本女武士大战黑龙",
+      "category": "动作与冒险"
+    },
+    "youmind:13381": {
+      "title": "母女机场重逢",
+      "category": "叙事与剧情"
+    },
+    "youmind:13462": {
+      "title": "朝鲜时代超自然战斗视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13389": {
+      "title": "日本家庭喜剧发型恶作剧",
+      "category": "喜剧"
+    },
+    "youmind:13456": {
+      "title": "日本超自然武术对决",
+      "category": "动作与冒险"
+    },
+    "youmind:13379": {
+      "title": "韩国女性沿海村庄 Vlog",
+      "category": "生活与 UGC"
+    },
+    "youmind:13394": {
+      "title": "动漫花卉战斗女主角",
+      "category": "动画"
+    },
+    "youmind:13384": {
+      "title": "女孩与神奇的白色小龙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13391": {
+      "title": "铲车事故现场",
+      "category": "其他"
+    },
+    "youmind:13385": {
+      "title": "黑暗奇幻兽人猎人变身",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13401": {
+      "title": "Seedance 2.5 中国寺庙动画短片提示词",
+      "category": "动画"
+    },
+    "youmind:13383": {
+      "title": "翡翠暮光之牙：狼人之战",
+      "category": "动作与冒险"
+    },
+    "youmind:13386": {
+      "title": "专业狗狗调酒师制作鸡尾酒",
+      "category": "美食"
+    },
+    "youmind:13396": {
+      "title": "超自然泳池魔法对决",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13380": {
+      "title": "女子化身风暴之翼",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13399": {
+      "title": "Seedance 2.5 朝鲜巫师动作序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13302": {
+      "title": "黑玫瑰执法者动作场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13298": {
+      "title": "科幻英雄陨石坠落",
+      "category": "动作与冒险"
+    },
+    "youmind:13316": {
+      "title": "超级英雄战斗序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13319": {
+      "title": "通勤列车奇幻景观第一部分",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13318": {
+      "title": "武士猫地面视角视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13306": {
+      "title": "紫禁城午夜公主视频",
+      "category": "叙事与剧情"
+    },
+    "youmind:13310": {
+      "title": "万圣节恐怖黑猫变身",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13311": {
+      "title": "果冻枪怪物追逐 VHS 风格",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13322": {
+      "title": "Seedance 2.5 浪漫短片导演提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:13308": {
+      "title": "午夜血脉动作惊悚片",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13297": {
+      "title": "粉色巨龙烹饪场景",
+      "category": "美食"
+    },
+    "youmind:13326": {
+      "title": "Seedance 2.5 魔法少女变身提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13315": {
+      "title": "狗与猫超级摩托车竞速提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13325": {
+      "title": "AI 视频模型对比：头发动画提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13305": {
+      "title": "魔法少女与龙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13303": {
+      "title": "首尔地铁丧尸恐怖提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13237": {
+      "title": "冬日雪人与小兔子的魔法场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13240": {
+      "title": "首尔街头复仇喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13225": {
+      "title": "搞笑南瓜跳舞 3D 动画提示词",
+      "category": "喜剧"
+    },
+    "youmind:13299": {
+      "title": "万圣节女王南瓜宫殿",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13300": {
+      "title": "男孩捕捉云朵午睡",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13245": {
+      "title": "樱花少女用念力移开巨石",
+      "category": "其他"
+    },
+    "youmind:13241": {
+      "title": "牛仔与猪的钻石奢华喜剧视频",
+      "category": "喜剧"
+    },
+    "youmind:13243": {
+      "title": "Dev Deepawali 瓦拉纳西 FPV 无人机视频",
+      "category": "纪实与旅行"
+    },
+    "youmind:13232": {
+      "title": "战士与魔法猫奇幻战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13233": {
+      "title": "巨物世界微距摄影视频",
+      "category": "运镜与特效"
+    },
+    "youmind:13228": {
+      "title": "心灵感应高级餐厅奇妙提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13242": {
+      "title": "念动力超级英雄少女视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13227": {
+      "title": "动漫武术对练提示词",
+      "category": "动画"
+    },
+    "youmind:13239": {
+      "title": "浣熊宝宝与斗牛犬搞笑动画",
+      "category": "喜剧"
+    },
+    "youmind:13189": {
+      "title": "丧尸围城：终极动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:13188": {
+      "title": "夜间驾驶惊险碰撞动作",
+      "category": "动作与冒险"
+    },
+    "youmind:13184": {
+      "title": "南瓜麻烦猫咪女巫",
+      "category": "喜剧"
+    },
+    "youmind:13231": {
+      "title": "皮克斯风格超声检查喜剧视频",
+      "category": "喜剧"
+    },
+    "youmind:13196": {
+      "title": "神奇冰淇淋惊喜视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13174": {
+      "title": "Seedance 2.5 视频角色替换提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:13178": {
+      "title": "万圣节南瓜店奇幻之旅",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13176": {
+      "title": "云端宫殿电影感镜头",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13175": {
+      "title": "Valkyrie vs Frost Wyrm 动漫战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13199": {
+      "title": "蓝龙水下奇幻",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13181": {
+      "title": "云端之上的天宫",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13190": {
+      "title": "猫狗摩托车特技视频",
+      "category": "动作与冒险"
+    },
+    "youmind:13187": {
+      "title": "韩国动作喜剧渡轮码头",
+      "category": "动作与冒险"
+    },
+    "youmind:13191": {
+      "title": "胖青蛙的爆笑冒险",
+      "category": "喜剧"
+    },
+    "youmind:13142": {
+      "title": "少女与机器人的奇幻邂逅",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13130": {
+      "title": "电影感变焦：四位男士登场",
+      "category": "运镜与特效"
+    },
+    "youmind:13246": {
+      "title": "Seedance 2.5 真人实拍：铁锤少女",
+      "category": "动作与冒险"
+    },
+    "youmind:13186": {
+      "title": "幼儿化妆喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:13138": {
+      "title": "幼龙小屋奇幻场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13131": {
+      "title": "吉卜力风格面包店烘焙制作",
+      "category": "动画"
+    },
+    "youmind:13132": {
+      "title": "静立女子与流动的城市交通",
+      "category": "运镜与特效"
+    },
+    "youmind:13506": {
+      "title": "电子产品展厅中的微缩冒险",
+      "category": "产品与广告"
+    },
+    "youmind:13136": {
+      "title": "皮克斯风格幼儿捣蛋记",
+      "category": "动画"
+    },
+    "youmind:13133": {
+      "title": "童话山脉骑行世界",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13137": {
+      "title": "从轨道到街道的无缝过渡",
+      "category": "运镜与特效"
+    },
+    "youmind:13109": {
+      "title": "东方奇幻：女剑客对决九尾狐娘",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13113": {
+      "title": "Seedance 2.5 东方风格电影感视频提示词",
+      "category": "其他"
+    },
+    "youmind:13114": {
+      "title": "老屋樱花破墙提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13106": {
+      "title": "巨型太空水母无人机镜头",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13101": {
+      "title": "老人与狗的雨衣发明",
+      "category": "产品与广告"
+    },
+    "youmind:13107": {
+      "title": "狗狗喜剧电话场景",
+      "category": "喜剧"
+    },
+    "youmind:13055": {
+      "title": "魔法万圣节仙境街道",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13056": {
+      "title": "时代广场机械格斗",
+      "category": "动作与冒险"
+    },
+    "youmind:13115": {
+      "title": "空手道场樱花碎瓦提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13062": {
+      "title": "万圣节恐怖豪宅视频提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:13063": {
+      "title": "女武术家动作序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:13065": {
+      "title": "黑暗奇幻幼龙场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:13007": {
+      "title": "滑板手墙面骑行视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12969": {
+      "title": "幼儿医生喜剧动画提示词",
+      "category": "动画"
+    },
+    "youmind:12971": {
+      "title": "穿越变幻世界的奔跑者",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12973": {
+      "title": "埃菲尔铁塔黄金时刻无人机航拍",
+      "category": "运镜与特效"
+    },
+    "youmind:12977": {
+      "title": "好莱坞大片式火车逃生",
+      "category": "动作与冒险"
+    },
+    "youmind:12970": {
+      "title": "父女皮克斯风格动画提示词",
+      "category": "动画"
+    },
+    "youmind:12972": {
+      "title": "Formula 1 最后一圈超车序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12979": {
+      "title": "幽灵偷吃布丁",
+      "category": "喜剧"
+    },
+    "youmind:12976": {
+      "title": "云雾山茶园跑酷格斗",
+      "category": "动作与冒险"
+    },
+    "youmind:12982": {
+      "title": "皮克斯万圣节女巫广告",
+      "category": "产品与广告"
+    },
+    "youmind:12980": {
+      "title": "哥特式万圣节龙奇幻视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12939": {
+      "title": "黑暗奇幻超级英雄电影提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12953": {
+      "title": "逼真 DV 风格夏夜视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12945": {
+      "title": "迪拜夜景超跑电影级序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12941": {
+      "title": "首尔 FPV 无人机航拍视频",
+      "category": "运镜与特效"
+    },
+    "youmind:12955": {
+      "title": "Topview T1 与 Seedance 2.5 战斗场景详细提示词结构",
+      "category": "动作与冒险"
+    },
+    "youmind:12935": {
+      "title": "Seedance 2.5 电影感喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:12929": {
+      "title": "Seedance 2.5：宝宝模仿奶奶厨房喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12940": {
+      "title": "手持旋转舞蹈测试",
+      "category": "运镜与特效"
+    },
+    "youmind:12932": {
+      "title": "乌龟栖息地房间视频",
+      "category": "纪实与旅行"
+    },
+    "youmind:12944": {
+      "title": "梦幻高山轮滑视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:12931": {
+      "title": "Seedance 2.5 万圣节浪漫视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:12952": {
+      "title": "异想天开的动漫猫咪咖啡馆场景",
+      "category": "动画"
+    },
+    "youmind:12943": {
+      "title": "善意守护记忆：日本视频",
+      "category": "叙事与剧情"
+    },
+    "youmind:12950": {
+      "title": "家庭睡眠动画提示词",
+      "category": "动画"
+    },
+    "youmind:12930": {
+      "title": "木乃伊超模万圣节喜剧提示词",
+      "category": "喜剧"
+    },
+    "youmind:12942": {
+      "title": "私人飞机悬疑电影短片",
+      "category": "叙事与剧情"
+    },
+    "youmind:12885": {
+      "title": "超现实沙漠房屋梦境",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12880": {
+      "title": "超级英雄起源电影级序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12881": {
+      "title": "闹鬼城堡万圣节场景",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12886": {
+      "title": "Seedance 2.5 万圣节节日电影感提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12893": {
+      "title": "Seedance 2.5 与 Topview T1 多场景提示词对比",
+      "category": "运镜与特效"
+    },
+    "youmind:12890": {
+      "title": "万圣节时尚广告视频",
+      "category": "产品与广告"
+    },
+    "youmind:12887": {
+      "title": "东京 FPV 无人机电影级镜头",
+      "category": "运镜与特效"
+    },
+    "youmind:12889": {
+      "title": "1950 年代韩国历史场景序列",
+      "category": "纪实与旅行"
+    },
+    "youmind:12884": {
+      "title": "Seedance 2.5 光学移焦测试提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12949": {
+      "title": "Deepfake 生活方式视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12879": {
+      "title": "万圣节幽灵惊吓跳吓",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12894": {
+      "title": "Kling 4.0 vs Seedance 2.5 预演测试",
+      "category": "运镜与特效"
+    },
+    "youmind:12882": {
+      "title": "万圣节民间恐怖怪物视频",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12896": {
+      "title": "Seedance 2.5 真实家庭视频提示词第一部分",
+      "category": "生活与 UGC"
+    },
+    "youmind:12839": {
+      "title": "Seedance 2.5 写实电影剧情提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:12837": {
+      "title": "超自然森林惊悚片",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12897": {
+      "title": "Seedance 2.5 与 Kling 4.0 动作迁移能力对比",
+      "category": "运镜与特效"
+    },
+    "youmind:12830": {
+      "title": "霓虹入侵赛博朋克动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12775": {
+      "title": "武术功夫动作视频",
+      "category": "动作与冒险"
+    },
+    "youmind:12787": {
+      "title": "纸鹤信使电影级动画",
+      "category": "动画"
+    },
+    "youmind:12824": {
+      "title": "雨夜武侠",
+      "category": "动作与冒险"
+    },
+    "youmind:12835": {
+      "title": "沙漠峡谷中的科幻警匪追逐",
+      "category": "动作与冒险"
+    },
+    "youmind:12778": {
+      "title": "在收费站上空飞行的特斯拉 Roadster",
+      "category": "动作与冒险"
+    },
+    "youmind:12772": {
+      "title": "高管企鹅办公室喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12791": {
+      "title": "东方奇幻：巨龙与白衣女子对峙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12793": {
+      "title": "重型机械体验视频提示词",
+      "category": "其他"
+    },
+    "youmind:12785": {
+      "title": "红发美人鱼与巨鲸",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12771": {
+      "title": "金铜色贡多拉过渡",
+      "category": "运镜与特效"
+    },
+    "youmind:12792": {
+      "title": "霓虹战区：幽灵突击军事动画",
+      "category": "动作与冒险"
+    },
+    "youmind:12790": {
+      "title": "机场护照大改造喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12784": {
+      "title": "深夜脱口秀 Tesla 吊坠",
+      "category": "其他"
+    },
+    "youmind:12786": {
+      "title": "霓虹街头汽车追逐镜头运动",
+      "category": "动作与冒险"
+    },
+    "youmind:12720": {
+      "title": "芝加哥市中心鲸鱼目击手机拍摄",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12726": {
+      "title": "微缩人物淋浴极限运动视频",
+      "category": "运镜与特效"
+    },
+    "youmind:12723": {
+      "title": "武术对决 Seedance 提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12734": {
+      "title": "液态生物变身保时捷",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12742": {
+      "title": "台湾偶像剧场景生成",
+      "category": "叙事与剧情"
+    },
+    "youmind:12717": {
+      "title": "高奇幻战士魔法战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12732": {
+      "title": "北极冰龙 vs 机械蟹",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12722": {
+      "title": "未来感超级跑车广告提示词",
+      "category": "产品与广告"
+    },
+    "youmind:12892": {
+      "title": "赛博朋克战士动作序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12718": {
+      "title": "晨雾中骑乘巨型猫咪的场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12735": {
+      "title": "法拉利入场动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12737": {
+      "title": "万圣节无限地狱战斗",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12730": {
+      "title": "美式零食射击喜剧电影",
+      "category": "喜剧"
+    },
+    "youmind:12731": {
+      "title": "印尼街头市场打斗场景",
+      "category": "动作与冒险"
+    },
+    "youmind:12738": {
+      "title": "特斯拉 Cybertruck 拉斯维加斯天坑混乱",
+      "category": "喜剧"
+    },
+    "youmind:12740": {
+      "title": "鼹鼠挖洞直通高尔夫果岭",
+      "category": "其他"
+    },
+    "youmind:12681": {
+      "title": "采石场中的武术对决",
+      "category": "动作与冒险"
+    },
+    "youmind:12689": {
+      "title": "企鹅单板滑雪特技搭档",
+      "category": "动作与冒险"
+    },
+    "youmind:12685": {
+      "title": "Seedance 2.5 动漫女战士对战冰晶怪物提示词",
+      "category": "动画"
+    },
+    "youmind:12688": {
+      "title": "Seedance 2.5 大象动画故事板提示词",
+      "category": "动画"
+    },
+    "youmind:12683": {
+      "title": "微型超市生存任务",
+      "category": "动作与冒险"
+    },
+    "youmind:12680": {
+      "title": "欧洲旅行 Vlog 电影感提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12692": {
+      "title": "速降长板原始实拍",
+      "category": "动作与冒险"
+    },
+    "youmind:12687": {
+      "title": "豪华列车灾难场景",
+      "category": "动作与冒险"
+    },
+    "youmind:12679": {
+      "title": "Cybertruck 时代广场科幻喜剧",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12678": {
+      "title": "雨天街区家庭录像风格提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12693": {
+      "title": "僵尸觉醒：校园霸凌者",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12691": {
+      "title": "Seedance 2.5 狼人变身恐怖喜剧",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12684": {
+      "title": "Seedance 2.5 黑暗奇幻战斗提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12682": {
+      "title": "粉色超级跑车变身序列",
+      "category": "其他"
+    },
+    "youmind:12638": {
+      "title": "电影级鸡肉比尔亚尼烹饪准备",
+      "category": "美食"
+    },
+    "youmind:12637": {
+      "title": "惊慌早晨动画",
+      "category": "动画"
+    },
+    "youmind:12640": {
+      "title": "儿科诊所疫苗接种喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12643": {
+      "title": "Tesla Roadster 停车喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12645": {
+      "title": "日本奇幻剑术对决",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12686": {
+      "title": "Seedance 2.5 vs Kling vs Minimax 对比提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12642": {
+      "title": "3D 动画浴室喜剧场景",
+      "category": "喜剧"
+    },
+    "youmind:12644": {
+      "title": "动漫少女沿海公路长板滑板",
+      "category": "动画"
+    },
+    "youmind:12646": {
+      "title": "液态金属变身恐怖场景",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12636": {
+      "title": "微型房间生存任务",
+      "category": "动作与冒险"
+    },
+    "youmind:12639": {
+      "title": "婴儿与狮子奇幻村庄",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12590": {
+      "title": "Seedance 2.5 风洞飞行提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12838": {
+      "title": "Seedance 2.5：从 3D 预演获取运动参考",
+      "category": "运镜与特效"
+    },
+    "youmind:12586": {
+      "title": "Seedance 2.0 逼真小猫视频提示词",
+      "category": "其他"
+    },
+    "youmind:12549": {
+      "title": "Seedance 2.5 秋季滑翔伞视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12540": {
+      "title": "男子跑上火箭特技表演",
+      "category": "动作与冒险"
+    },
+    "youmind:12545": {
+      "title": "战马风暴兽变身视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12546": {
+      "title": "Seedance 2.5 突发新闻直播提示词",
+      "category": "其他"
+    },
+    "youmind:12541": {
+      "title": "液态金属变身巨型机甲",
+      "category": "动作与冒险"
+    },
+    "youmind:12489": {
+      "title": "黑暗战士到天使的变身",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12544": {
+      "title": "Seedance 2.5 黑暗奇幻剑之仪式提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12490": {
+      "title": "草原女战士马上激战场景",
+      "category": "动作与冒险"
+    },
+    "youmind:12491": {
+      "title": "Seedance 2.5 古代魔法水龙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12507": {
+      "title": "晨雾中的热气球之旅",
+      "category": "生活与 UGC"
+    },
+    "youmind:12498": {
+      "title": "Seedance 2.5 超级英雄棒球比赛提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12505": {
+      "title": "Seedance 2.5 科幻战争场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12495": {
+      "title": "外星河流龙飞行提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12496": {
+      "title": "Seedance 2.5 史诗古代皇家剑斗提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12500": {
+      "title": "哥特动漫主播房间参观",
+      "category": "动画"
+    },
+    "youmind:12479": {
+      "title": "炸鸡伴身的超级英雄救援",
+      "category": "动作与冒险"
+    },
+    "youmind:12502": {
+      "title": "Seedance 2.5 霓虹酒吧鸡尾酒服务提示词",
+      "category": "美食"
+    },
+    "youmind:12493": {
+      "title": "厚涂油画雨景",
+      "category": "运镜与特效"
+    },
+    "youmind:12503": {
+      "title": "精灵游侠守护幼苗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12506": {
+      "title": "Seedance 2.5 超级英雄救援提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12499": {
+      "title": "Seedance 2.5 主播房间参考提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12427": {
+      "title": "赛璐璐风格动漫：水手与格斗家街头对决",
+      "category": "动画"
+    },
+    "youmind:12401": {
+      "title": "敞篷车中猫咪唱歌视频",
+      "category": "喜剧"
+    },
+    "youmind:12434": {
+      "title": "Seedance 2.5 哥特动漫剑斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12405": {
+      "title": "奇幻女英雄大战石魔像",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12400": {
+      "title": "柯基办公室实习生恶作剧视频",
+      "category": "喜剧"
+    },
+    "youmind:12419": {
+      "title": "韩国动作喜剧：滑板车追逐战",
+      "category": "喜剧"
+    },
+    "youmind:12406": {
+      "title": "微型花园探险家",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12494": {
+      "title": "女学生控水守护者",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12415": {
+      "title": "灵魂变身序列：动物形态转换",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12433": {
+      "title": "Seedance 2.5 奇幻厨房场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12410": {
+      "title": "丛林霸王龙恐惧特写 Seedance",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12430": {
+      "title": "Seedance 2.5 猫骑士决斗提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12417": {
+      "title": "皮克斯风格糖果通道跌倒",
+      "category": "动画"
+    },
+    "youmind:12423": {
+      "title": "黑暗奇幻哥特大厅战斗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12428": {
+      "title": "首尔机场闹剧式滑稽片段",
+      "category": "喜剧"
+    },
+    "youmind:12432": {
+      "title": "Seedance 2.5 龙烹饪喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12424": {
+      "title": "战争电影风格怪兽场景",
+      "category": "动作与冒险"
+    },
+    "youmind:12429": {
+      "title": "Seedance 2.5 动漫喜剧对决提示词",
+      "category": "喜剧"
+    },
+    "youmind:12431": {
+      "title": "Seedance 2.5 恐怖动作提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12408": {
+      "title": "闪电元素变身 Seedance",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12422": {
+      "title": "午夜街区格斗动漫打斗",
+      "category": "动作与冒险"
+    },
+    "youmind:12504": {
+      "title": "Seedance 2.5 角色一致性工作流",
+      "category": "运镜与特效"
+    },
+    "youmind:12420": {
+      "title": "奇幻舞厅：精灵女子与幼龙",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12425": {
+      "title": "钢铁巨人失控货物电影动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12435": {
+      "title": "Seedance 2.5 演唱会场景片段 D 提示词",
+      "category": "音乐与表演"
+    },
+    "youmind:12365": {
+      "title": "赛博朋克机甲大战怪兽",
+      "category": "动作与冒险"
+    },
+    "youmind:12416": {
+      "title": "便利店武术对决",
+      "category": "动作与冒险"
+    },
+    "youmind:12414": {
+      "title": "水与雷战士对决",
+      "category": "动作与冒险"
+    },
+    "youmind:12371": {
+      "title": "液态金属宝马组装",
+      "category": "产品与广告"
+    },
+    "youmind:12360": {
+      "title": "武侠战士元素领域动画",
+      "category": "动作与冒险"
+    },
+    "youmind:12323": {
+      "title": "Neo 与 Morpheus 道场对决动漫",
+      "category": "动作与冒险"
+    },
+    "youmind:12310": {
+      "title": "Seedance 2.5 外星入侵伪纪录片",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12318": {
+      "title": "韩国女孩晨间瑜伽视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:12311": {
+      "title": "宇宙之门奇幻场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12320": {
+      "title": "海盗厨师与鹦鹉的蛋糕灾难",
+      "category": "美食"
+    },
+    "youmind:12339": {
+      "title": "Maka 和 Roni 的破框动画",
+      "category": "动画"
+    },
+    "youmind:12314": {
+      "title": "月光雏菊奇幻音乐视频",
+      "category": "音乐与表演"
+    },
+    "youmind:12334": {
+      "title": "韩国高中动作电影提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12341": {
+      "title": "户外卡丁车竞速视频",
+      "category": "动作与冒险"
+    },
+    "youmind:12335": {
+      "title": "高端 3D 动画电影质感提示词",
+      "category": "动画"
+    },
+    "youmind:12331": {
+      "title": "男孩与金毛寻回犬动画提示词",
+      "category": "动画"
+    },
+    "youmind:12333": {
+      "title": "黑暗奇幻：石头觉醒提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12327": {
+      "title": "小猫与巨龙的激战",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12330": {
+      "title": "微型超市动作序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12322": {
+      "title": "章鱼擦窗工复古喜剧",
+      "category": "喜剧"
+    },
+    "youmind:12246": {
+      "title": "母子水上滑梯 3D",
+      "category": "动画"
+    },
+    "youmind:12264": {
+      "title": "印度村庄夜晚舞蹈庆典",
+      "category": "生活与 UGC"
+    },
+    "youmind:12332": {
+      "title": "韩国校园走廊动作喜剧",
+      "category": "动作与冒险"
+    },
+    "youmind:12242": {
+      "title": "奇幻屋顶龙追逐",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12271": {
+      "title": "逼真骑马训练视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12254": {
+      "title": "未来主义城市自动驾驶公交站台",
+      "category": "其他"
+    },
+    "youmind:12257": {
+      "title": "像素艺术沙漠赏金猎人",
+      "category": "动画"
+    },
+    "youmind:12255": {
+      "title": "京都小巷春日漫步",
+      "category": "生活与 UGC"
+    },
+    "youmind:12269": {
+      "title": "地铁站追逐打斗",
+      "category": "动作与冒险"
+    },
+    "youmind:12253": {
+      "title": "神奇水果乐园宝宝西瓜船之旅",
+      "category": "其他"
+    },
+    "youmind:12244": {
+      "title": "甜蜜情侣浪漫喜剧混乱",
+      "category": "喜剧"
+    },
+    "youmind:12247": {
+      "title": "奇思妙想的星空白日梦视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12212": {
+      "title": "动漫风格罗宋汤制作提示词",
+      "category": "美食"
+    },
+    "youmind:12270": {
+      "title": "奇幻海洋冒险视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12207": {
+      "title": "韩国功夫女孩电梯打斗提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12268": {
+      "title": "奢华时尚购物之旅：闺蜜同行",
+      "category": "生活与 UGC"
+    },
+    "youmind:12210": {
+      "title": "丛林冒险 3D 动画提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:12245": {
+      "title": "车辆变身机器人",
+      "category": "动作与冒险"
+    },
+    "youmind:12250": {
+      "title": "咖啡装甲变身视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12272": {
+      "title": "健身拳击馆初次体验视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:12249": {
+      "title": "电影院里的电影感喜剧爆米花恶作剧",
+      "category": "喜剧"
+    },
+    "youmind:12329": {
+      "title": "月宫玉兔奇幻视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12206": {
+      "title": "皮克斯风格家庭喜剧动画提示词",
+      "category": "动画"
+    },
+    "youmind:12211": {
+      "title": "油画风格秋季风景视频提示词",
+      "category": "其他"
+    },
+    "youmind:12208": {
+      "title": "FPV 摩托车追逐视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12252": {
+      "title": "魔法森林传送门发现",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12141": {
+      "title": "士兵大战外星人战斗提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12135": {
+      "title": "日本传统电影之旅",
+      "category": "生活与 UGC"
+    },
+    "youmind:12134": {
+      "title": "小猫与巨龙的史诗对决",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12120": {
+      "title": "Seedance 2.5 打造的科幻战士激战场景",
+      "category": "动作与冒险"
+    },
+    "youmind:12202": {
+      "title": "电影级厨房牛排烹饪动画",
+      "category": "美食"
+    },
+    "youmind:12153": {
+      "title": "博物馆奇幻转场提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12147": {
+      "title": "奇幻猫咪弓箭手动作提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12128": {
+      "title": "宁静湖泊油画风格视频",
+      "category": "其他"
+    },
+    "youmind:12139": {
+      "title": "古希腊过山车",
+      "category": "其他"
+    },
+    "youmind:12151": {
+      "title": "空手道打斗序列提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12148": {
+      "title": "未来都市摩托车追逐提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12158": {
+      "title": "动漫风格乒乓球对决提示词",
+      "category": "动画"
+    },
+    "youmind:12155": {
+      "title": "基于 Seedance 2.5 的 AI 广告视频工作流",
+      "category": "产品与广告"
+    },
+    "youmind:12156": {
+      "title": "Seedance 2.5 日落山巅骏马导演提示词",
+      "category": "其他"
+    },
+    "youmind:12065": {
+      "title": "赛博朋克凤凰变身序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12058": {
+      "title": "黑暗奇幻战斗：树灵守护者",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12055": {
+      "title": "春日樱花下的韩国女子漫步",
+      "category": "生活与 UGC"
+    },
+    "youmind:12086": {
+      "title": "日本秋日森林障碍赛道视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:12154": {
+      "title": "巴黎街道一镜到底提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12061": {
+      "title": "19 世纪托斯卡纳农妇纪录片风格",
+      "category": "纪实与旅行"
+    },
+    "youmind:12059": {
+      "title": "打水漂光效",
+      "category": "运镜与特效"
+    },
+    "youmind:12085": {
+      "title": "电影感 1990 年代餐厅场景",
+      "category": "生活与 UGC"
+    },
+    "youmind:12066": {
+      "title": "每周萌鸟 3D 动画",
+      "category": "动画"
+    },
+    "youmind:12070": {
+      "title": "好莱坞 MMA 动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:12011": {
+      "title": "女巫水魔法动作",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11998": {
+      "title": "SPD 红战士真人变身动作",
+      "category": "动作与冒险"
+    },
+    "youmind:12016": {
+      "title": "从电视中救出儿媳",
+      "category": "叙事与剧情"
+    },
+    "youmind:11993": {
+      "title": "淋浴后取快递的喜剧瞬间",
+      "category": "喜剧"
+    },
+    "youmind:12001": {
+      "title": "恐怖医院走廊闪烁",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:12006": {
+      "title": "实验室里的巨型果冻怪物",
+      "category": "喜剧"
+    },
+    "youmind:12020": {
+      "title": "丛林变身动作戏",
+      "category": "动作与冒险"
+    },
+    "youmind:12024": {
+      "title": "秋日公园写生好友 - Seedance 2.5",
+      "category": "运镜与特效"
+    },
+    "youmind:12009": {
+      "title": "电子游戏现实切换提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:12084": {
+      "title": "Seedance 2.5 行走森林超现实视频",
+      "category": "其他"
+    },
+    "youmind:11996": {
+      "title": "超写实动漫水墨动作序列",
+      "category": "动画"
+    },
+    "youmind:12018": {
+      "title": "怀旧校车之旅",
+      "category": "生活与 UGC"
+    },
+    "youmind:12012": {
+      "title": "纽约卡丁车漂移序列",
+      "category": "动作与冒险"
+    },
+    "youmind:11995": {
+      "title": "梦幻山巅小屋攀登之旅",
+      "category": "奇幻与科幻"
+    },
+    "youmind:12023": {
+      "title": "Seedance 视频场景延续",
+      "category": "动作与冒险"
+    },
+    "youmind:11942": {
+      "title": "第一部翻盖手机反应视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:11924": {
+      "title": "极速者 vs 飞行英雄：史诗对决",
+      "category": "动作与冒险"
+    },
+    "youmind:11925": {
+      "title": "混乱意大利餐厅 3D 动画",
+      "category": "动画"
+    },
+    "youmind:11961": {
+      "title": "日本秋季祭典狮子舞提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11948": {
+      "title": "宝宝恶作剧：叫醒熟睡的老爸",
+      "category": "动画"
+    },
+    "youmind:11957": {
+      "title": "可爱小猫在夜晚城市人行道上的舞蹈",
+      "category": "其他"
+    },
+    "youmind:11950": {
+      "title": "Seedance 2.5 街头画家视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11953": {
+      "title": "超写实电影级 FPV 城市毁灭场景",
+      "category": "动作与冒险"
+    },
+    "youmind:11946": {
+      "title": "Flora Girl Runaway Flower Animation",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11933": {
+      "title": "沙漠公路蝎子视频对比",
+      "category": "运镜与特效"
+    },
+    "youmind:11930": {
+      "title": "Seedance 2.5 武士群战视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11955": {
+      "title": "电影感鹦鹉理发喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:11941": {
+      "title": "土耳其电影感 FPV 旅行影片提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11958": {
+      "title": "学校礼堂武术打斗序列",
+      "category": "动作与冒险"
+    },
+    "youmind:11935": {
+      "title": "科幻船长海报风格转换",
+      "category": "其他"
+    },
+    "youmind:11863": {
+      "title": "赛博朋克女战士动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:11959": {
+      "title": "Seedance 2.5 情感人像视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:11858": {
+      "title": "魔法童话头巾女孩视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11932": {
+      "title": "乐高积木搭建延时动画",
+      "category": "运镜与特效"
+    },
+    "youmind:11868": {
+      "title": "女子变身黑豹",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11861": {
+      "title": "幼儿剃须泡沫喜剧",
+      "category": "喜剧"
+    },
+    "youmind:11877": {
+      "title": "Seedance 2.5 概念广告提示词",
+      "category": "产品与广告"
+    },
+    "youmind:11855": {
+      "title": "土耳其赛博朋克旅行影片提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11878": {
+      "title": "小猴子家庭派对场景",
+      "category": "喜剧"
+    },
+    "youmind:11874": {
+      "title": "迷你女性便利店冒险",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11859": {
+      "title": "AI 网红角色替换视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11873": {
+      "title": "巨型温室中的迷你园丁动画",
+      "category": "动画"
+    },
+    "youmind:11876": {
+      "title": "Milo Penguin 3D 动画提示词",
+      "category": "动画"
+    },
+    "youmind:11827": {
+      "title": "快速电影级转场挑战",
+      "category": "运镜与特效"
+    },
+    "youmind:11853": {
+      "title": "电影感滑雪板第一人称视角虫洞转场",
+      "category": "运镜与特效"
+    },
+    "youmind:11823": {
+      "title": "奇幻武士猫动作序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11833": {
+      "title": "Seedance 2.5 水稻收割场景",
+      "category": "纪实与旅行"
+    },
+    "youmind:11832": {
+      "title": "四季东亚螺钿艺术视频",
+      "category": "其他"
+    },
+    "youmind:11831": {
+      "title": "Dolly Zoom 恐怖效果提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11826": {
+      "title": "奇幻魔法世界转场",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11768": {
+      "title": "微型发条探险家动画提示词",
+      "category": "动画"
+    },
+    "youmind:11821": {
+      "title": "CGI 忍者动漫战斗序列",
+      "category": "动画"
+    },
+    "youmind:11825": {
+      "title": "可爱小猫与花朵提示词",
+      "category": "其他"
+    },
+    "youmind:11779": {
+      "title": "Seedance 2.5 吉祥物休息与互动视频提示词",
+      "category": "产品与广告"
+    },
+    "youmind:11729": {
+      "title": "酥脆韩式炸鸡食谱视频",
+      "category": "产品与广告"
+    },
+    "youmind:11728": {
+      "title": "首尔社区的善意",
+      "category": "生活与 UGC"
+    },
+    "youmind:11742": {
+      "title": "微型女性街机动作",
+      "category": "动作与冒险"
+    },
+    "youmind:11766": {
+      "title": "Seedance 2.5 现代战争视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11780": {
+      "title": "住宅区街道遛狗",
+      "category": "生活与 UGC"
+    },
+    "youmind:11778": {
+      "title": "动漫吸血鬼猎人动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:11735": {
+      "title": "甩镜镜头运动 AI 视频",
+      "category": "运镜与特效"
+    },
+    "youmind:11777": {
+      "title": "超写实中式烹饪视频提示词",
+      "category": "美食"
+    },
+    "youmind:11741": {
+      "title": "追逐场景多镜头提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11727": {
+      "title": "雨滴逆流而上",
+      "category": "其他"
+    },
+    "youmind:11743": {
+      "title": "微型工人游乐园",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11724": {
+      "title": "奇幻之战：黄金时刻",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11732": {
+      "title": "电影级科幻战士战斗序列",
+      "category": "动作与冒险"
+    },
+    "youmind:11641": {
+      "title": "电影院动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:11639": {
+      "title": "森林守护者奇幻序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11655": {
+      "title": "巴黎街头微缩女性",
+      "category": "运镜与特效"
+    },
+    "youmind:11635": {
+      "title": "迷你大厨巨型厨房动画",
+      "category": "动画"
+    },
+    "youmind:11644": {
+      "title": "科幻战争片：太空陆战队员",
+      "category": "动作与冒险"
+    },
+    "youmind:11640": {
+      "title": "劈山之术动作场面",
+      "category": "动作与冒险"
+    },
+    "youmind:11647": {
+      "title": "切尔诺贝利前夜电影故事",
+      "category": "叙事与剧情"
+    },
+    "youmind:11659": {
+      "title": "Tyler Rake 动漫街头场景",
+      "category": "动画"
+    },
+    "youmind:11653": {
+      "title": "日本公园变小动作场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11638": {
+      "title": "仓鼠健身兄弟喜剧短片",
+      "category": "喜剧"
+    },
+    "youmind:11657": {
+      "title": "敢死队动漫短片",
+      "category": "动作与冒险"
+    },
+    "youmind:11658": {
+      "title": "微缩女巫万圣节",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11652": {
+      "title": "电影级森林格斗编排",
+      "category": "动作与冒险"
+    },
+    "youmind:11575": {
+      "title": "电影感火车打斗场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11558": {
+      "title": "雨天火车站奇幻场景提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11552": {
+      "title": "电影感奇幻冒险提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11565": {
+      "title": "忧郁的秋日森林漫步",
+      "category": "其他"
+    },
+    "youmind:11564": {
+      "title": "秋叶魔法跑酷",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11561": {
+      "title": "火山爆米花喷发场景",
+      "category": "其他"
+    },
+    "youmind:11590": {
+      "title": "电影感特工简报场景提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:11571": {
+      "title": "天空信使奇幻动作序列",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11566": {
+      "title": "超现实梦境柑橘角色",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11539": {
+      "title": "Seedance 2.5 涩谷奇幻巨龙降临提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11554": {
+      "title": "巴黎无人机电影感提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11576": {
+      "title": "龙骑士黑暗奇幻史诗",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11579": {
+      "title": "周一工作表现艺术",
+      "category": "其他"
+    },
+    "youmind:11574": {
+      "title": "冻结城市斑马线特效",
+      "category": "运镜与特效"
+    },
+    "youmind:11583": {
+      "title": "火车站动作视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11585": {
+      "title": "科幻士兵无人机战斗视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11656": {
+      "title": "动漫晨间通勤场景序列",
+      "category": "动画"
+    },
+    "youmind:11570": {
+      "title": "微型复古汽车修复延时摄影",
+      "category": "纪实与旅行"
+    },
+    "youmind:11584": {
+      "title": "办公室潜行游戏视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11577": {
+      "title": "水下金鱼美容特写",
+      "category": "其他"
+    },
+    "youmind:11491": {
+      "title": "水上滑梯失误合集病毒视频",
+      "category": "喜剧"
+    },
+    "youmind:11488": {
+      "title": "好莱坞惊悚片：雨夜孤宅对峙场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:11496": {
+      "title": "美人鱼壁画摆拍视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11502": {
+      "title": "《死神》与《鬼灭之刃》动漫对决",
+      "category": "动作与冒险"
+    },
+    "youmind:11498": {
+      "title": "母子皮克斯风格",
+      "category": "动画"
+    },
+    "youmind:11587": {
+      "title": "迷你滑板少年的桌面冒险",
+      "category": "动作与冒险"
+    },
+    "youmind:11415": {
+      "title": "科幻战士变身提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11420": {
+      "title": "都市动作惊悚片序列",
+      "category": "动作与冒险"
+    },
+    "youmind:11406": {
+      "title": "武士战斗动漫视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11421": {
+      "title": "科幻摩托车变形追逐",
+      "category": "动作与冒险"
+    },
+    "youmind:11589": {
+      "title": "冰淇淋摊主电影感动画",
+      "category": "动画"
+    },
+    "youmind:11423": {
+      "title": "可爱企鹅宝宝花园漫步",
+      "category": "动画"
+    },
+    "youmind:11417": {
+      "title": "分镜重绘提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11416": {
+      "title": "奇幻女王骑龙提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11413": {
+      "title": "地中海长板滑手提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11403": {
+      "title": "气动球体物理模拟提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11412": {
+      "title": "动漫风格书店午后场景",
+      "category": "动画"
+    },
+    "youmind:11429": {
+      "title": "Sky Pirate Action Comedy Prompt",
+      "category": "喜剧"
+    },
+    "youmind:11428": {
+      "title": "生化危机恶搞斑点狗视频",
+      "category": "动作与冒险"
+    },
+    "youmind:11409": {
+      "title": "空中飞行员动作视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11408": {
+      "title": "黑暗奇幻秋日森林视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11324": {
+      "title": "精灵战士变身视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11323": {
+      "title": "复古未来主义城市电影序列提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11321": {
+      "title": "Lofi 卧室天空塔变形循环",
+      "category": "动画"
+    },
+    "youmind:11259": {
+      "title": "唐代中秋电影风格提示词",
+      "category": "其他"
+    },
+    "youmind:11241": {
+      "title": "高级时装杂志拍摄",
+      "category": "生活与 UGC"
+    },
+    "youmind:11229": {
+      "title": "月光废墟大教堂重建视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11240": {
+      "title": "韩式杂菜动漫烹饪视频提示词",
+      "category": "美食"
+    },
+    "youmind:11238": {
+      "title": "狗狗赢得 UFC 冠军",
+      "category": "喜剧"
+    },
+    "youmind:11255": {
+      "title": "可爱水獭摄影 3D 动画",
+      "category": "动画"
+    },
+    "youmind:11234": {
+      "title": "鹰遇电影感提示词",
+      "category": "纪实与旅行"
+    },
+    "youmind:11247": {
+      "title": "MMA 格斗宣传片视频提示词",
+      "category": "产品与广告"
+    },
+    "youmind:11189": {
+      "title": "白袍战士奇幻动作",
+      "category": "动作与冒险"
+    },
+    "youmind:11200": {
+      "title": "好莱坞动作惊悚片保镖场景",
+      "category": "动作与冒险"
+    },
+    "youmind:11254": {
+      "title": "生物突破银幕视频提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11215": {
+      "title": "微型巧克力工厂延时摄影",
+      "category": "美食"
+    },
+    "youmind:11250": {
+      "title": "运动控制 Reel 趋势提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11213": {
+      "title": "山地自行车追逐循环动画",
+      "category": "动画"
+    },
+    "youmind:11217": {
+      "title": "狼人变身黑暗奇幻",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11192": {
+      "title": "电影级厨师烹饪表演",
+      "category": "动画"
+    },
+    "youmind:11207": {
+      "title": "猫咪偷吃吐司的厨房场景",
+      "category": "喜剧"
+    },
+    "youmind:11195": {
+      "title": "血铸 vs 金甲对决",
+      "category": "动作与冒险"
+    },
+    "youmind:11196": {
+      "title": "沿海长板滑行场景提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11164": {
+      "title": "BBQ Food Cinematography Prompt",
+      "category": "美食"
+    },
+    "youmind:11159": {
+      "title": "电影感自行车快递员城市冒险",
+      "category": "动作与冒险"
+    },
+    "youmind:11167": {
+      "title": "BLEACH Bankai Katen Kyokotsu Scene",
+      "category": "动作与冒险"
+    },
+    "youmind:11210": {
+      "title": "动漫风格炸猪排盖饭烹饪食谱",
+      "category": "美食"
+    },
+    "youmind:11166": {
+      "title": "浩克大战霸王龙：暴雨中的对决",
+      "category": "动作与冒险"
+    },
+    "youmind:11171": {
+      "title": "狗狗拉力赛车驾驶场景",
+      "category": "喜剧"
+    },
+    "youmind:11174": {
+      "title": "UFO 绑架奶牛智能手机视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:11158": {
+      "title": "韩剧滑翔伞场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:11161": {
+      "title": "时间静止喷泉场景",
+      "category": "运镜与特效"
+    },
+    "youmind:11176": {
+      "title": "屋顶晾衣蒙太奇提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11111": {
+      "title": "搞笑机器人晨间日常视频",
+      "category": "喜剧"
+    },
+    "youmind:11175": {
+      "title": "恐怖巴士袭击短片提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11122": {
+      "title": "Apex Ruin Superhero Battle Prompt",
+      "category": "动作与冒险"
+    },
+    "youmind:11120": {
+      "title": "雨夜追逐时停动作提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11136": {
+      "title": "韩国大学生超自然动作场景",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11110": {
+      "title": "可爱 3D 动画宝宝动物视频",
+      "category": "其他"
+    },
+    "youmind:11141": {
+      "title": "泡泡糖鸭子惊喜动画",
+      "category": "喜剧"
+    },
+    "youmind:11137": {
+      "title": "木雕飞鸟动画",
+      "category": "动画"
+    },
+    "youmind:11143": {
+      "title": "电影级厨师视频提示词",
+      "category": "美食"
+    },
+    "youmind:11140": {
+      "title": "摄政时期时代蒙太奇",
+      "category": "叙事与剧情"
+    },
+    "youmind:11135": {
+      "title": "农夫月球重力反转动画",
+      "category": "动画"
+    },
+    "youmind:11130": {
+      "title": "哨兵与机械军团对峙",
+      "category": "动作与冒险"
+    },
+    "youmind:11129": {
+      "title": "战士走出电影",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11109": {
+      "title": "隐秘绿色天堂探索视频",
+      "category": "其他"
+    },
+    "youmind:11113": {
+      "title": "城市公寓打斗场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:11133": {
+      "title": "狼人变身视频提示词",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:11075": {
+      "title": "海啸灾难电影级序列",
+      "category": "叙事与剧情"
+    },
+    "youmind:11144": {
+      "title": "火山疏散城市延时摄影",
+      "category": "纪实与旅行"
+    },
+    "youmind:11080": {
+      "title": "超现实威尼斯镜像维度",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11077": {
+      "title": "女战士魔法动作场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11074": {
+      "title": "海狸与鳄鱼 3D 动画",
+      "category": "动画"
+    },
+    "youmind:11145": {
+      "title": "中世纪伦敦桥纪录片",
+      "category": "纪实与旅行"
+    },
+    "youmind:11079": {
+      "title": "中国水墨风动画",
+      "category": "动画"
+    },
+    "youmind:11076": {
+      "title": "女子帮助老人推关东煮车",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11094": {
+      "title": "皮克斯风格幼儿动画",
+      "category": "动画"
+    },
+    "youmind:11078": {
+      "title": "海滩上小猫献玫瑰",
+      "category": "其他"
+    },
+    "youmind:11067": {
+      "title": "Seedance 2.5 电影级超级英雄起源故事提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:11064": {
+      "title": "微缩山村建造延时摄影",
+      "category": "其他"
+    },
+    "youmind:11054": {
+      "title": "可爱仓鼠玫瑰视频提示词",
+      "category": "动画"
+    },
+    "youmind:11055": {
+      "title": "吉娃娃披萨拉丝搞笑视频提示词",
+      "category": "美食"
+    },
+    "youmind:11057": {
+      "title": "水獭与白鹅湖畔动画提示词",
+      "category": "动画"
+    },
+    "youmind:11056": {
+      "title": "超能力夜市视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:11058": {
+      "title": "水墨风孙悟空动画",
+      "category": "动画"
+    },
+    "youmind:11016": {
+      "title": "日本女性人群定格舞蹈",
+      "category": "生活与 UGC"
+    },
+    "youmind:11063": {
+      "title": "迷你骑士 vs 恶魔巨虫动画",
+      "category": "动画"
+    },
+    "youmind:11029": {
+      "title": "秋日忧郁动画短片提示词",
+      "category": "动画"
+    },
+    "youmind:11028": {
+      "title": "赛博朋克轮滑提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:11015": {
+      "title": "田野中奔跑的可爱小狗",
+      "category": "其他"
+    },
+    "youmind:11025": {
+      "title": "夜市大厨猛火炒锅提示词",
+      "category": "美食"
+    },
+    "youmind:11036": {
+      "title": "中国功夫茶茶艺提示词",
+      "category": "美食"
+    },
+    "youmind:11031": {
+      "title": "魔法森林中的神秘女子",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10993": {
+      "title": "微型稻田延时摄影提示词",
+      "category": "纪实与旅行"
+    },
+    "youmind:11030": {
+      "title": "韩式校园食堂剧情提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:11037": {
+      "title": "鸽子闹剧对决",
+      "category": "喜剧"
+    },
+    "youmind:11033": {
+      "title": "粉色拖拉机喷气引擎追逐战",
+      "category": "动作与冒险"
+    },
+    "youmind:11061": {
+      "title": "最后的纸鹤折纸世界",
+      "category": "叙事与剧情"
+    },
+    "youmind:10995": {
+      "title": "Seedance 2.5 微观文明箭矢提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10998": {
+      "title": "Seedance 2.5 吉他演奏视频提示词",
+      "category": "音乐与表演"
+    },
+    "youmind:10997": {
+      "title": "灰色人群中红衣女子视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:10985": {
+      "title": "城市追逐惊悚片视频提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:10986": {
+      "title": "日本冬日清晨泡茶视频",
+      "category": "美食"
+    },
+    "youmind:10962": {
+      "title": "Seedance 2.5 冻结人群电影感视频",
+      "category": "运镜与特效"
+    },
+    "youmind:10960": {
+      "title": "赛博朋克自由落体第一人称视角视频",
+      "category": "动作与冒险"
+    },
+    "youmind:10966": {
+      "title": "水晶厨房变身",
+      "category": "运镜与特效"
+    },
+    "youmind:10961": {
+      "title": "猫咪救援喜剧视频提示词",
+      "category": "喜剧"
+    },
+    "youmind:10958": {
+      "title": "Bunny Grand Prix Cinematic Video Prompt",
+      "category": "动画"
+    },
+    "youmind:10964": {
+      "title": "Seedance 2.5 未来自我警告视频",
+      "category": "叙事与剧情"
+    },
+    "youmind:10959": {
+      "title": "多场景转场视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:10967": {
+      "title": "稻田里的可爱兔子动画",
+      "category": "动画"
+    },
+    "youmind:10957": {
+      "title": "首尔电影级奢华生活方式视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:10936": {
+      "title": "真人与动漫角色烹饪场景提示词",
+      "category": "美食"
+    },
+    "youmind:10915": {
+      "title": "室内泳池水花飞溅",
+      "category": "生活与 UGC"
+    },
+    "youmind:10968": {
+      "title": "Seedance 2.5 面部身份视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:10933": {
+      "title": "沙漠战士动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:10919": {
+      "title": "南极冰层突破",
+      "category": "纪实与旅行"
+    },
+    "youmind:10914": {
+      "title": "山河穿越冒险",
+      "category": "动作与冒险"
+    },
+    "youmind:10924": {
+      "title": "Seedance 2.5 定格动画风格绳索提示词",
+      "category": "动画"
+    },
+    "youmind:10920": {
+      "title": "令人不安的人群转身时尚视频提示词",
+      "category": "运镜与特效"
+    },
+    "youmind:10939": {
+      "title": "手绘水彩视频提示词",
+      "category": "动画"
+    },
+    "youmind:10916": {
+      "title": "Duolingo 猫头鹰夜视监控",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:10911": {
+      "title": "狂战士 vs 宇宙利维坦战斗提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10921": {
+      "title": "现代罗马架空历史视频提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10907": {
+      "title": "霸王龙雨林电影感对比提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10925": {
+      "title": "可爱小兔宝宝 3D 动画提示词",
+      "category": "动画"
+    },
+    "youmind:10875": {
+      "title": "后启示录教室电影剧照提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:10885": {
+      "title": "武器形态演变",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10887": {
+      "title": "吸烟女子与人群同步视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:10889": {
+      "title": "毛绒兔子沙发动画",
+      "category": "动画"
+    },
+    "youmind:10886": {
+      "title": "地铁武术动作场景",
+      "category": "动作与冒险"
+    },
+    "youmind:10877": {
+      "title": "皮克斯风格烹饪短片提示词",
+      "category": "动画"
+    },
+    "youmind:10824": {
+      "title": "韩国女性烹饪失误 MiniDV 风格",
+      "category": "喜剧"
+    },
+    "youmind:10839": {
+      "title": "毛茸茸小鸡和解动画",
+      "category": "动画"
+    },
+    "youmind:10843": {
+      "title": "黑暗奇幻战士战斗提示词",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10823": {
+      "title": "韩国女性周日家务 DV 风格视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:10844": {
+      "title": "动漫风格沿海小镇滑板少女提示词",
+      "category": "动画"
+    },
+    "youmind:10846": {
+      "title": "同步群舞视频提示词",
+      "category": "生活与 UGC"
+    },
+    "youmind:10841": {
+      "title": "电影感都市邂逅提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:10828": {
+      "title": "武侠史诗动作风格提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:10833": {
+      "title": "桃子精灵蜂蜜饮品动画",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10827": {
+      "title": "黑暗法师与光明战士对决",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10830": {
+      "title": "皮克斯风格海盗船 ASMR 喜剧视频",
+      "category": "喜剧"
+    },
+    "youmind:10853": {
+      "title": "皮克斯风格迷你纸杯蛋糕建造视频提示词",
+      "category": "动画"
+    },
+    "youmind:10825": {
+      "title": "韩国好友午夜公路旅行",
+      "category": "生活与 UGC"
+    },
+    "youmind:10831": {
+      "title": "可爱蘑菇生物情感视频",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10826": {
+      "title": "温馨秋日雨景与咖啡视频",
+      "category": "生活与 UGC"
+    },
+    "youmind:10852": {
+      "title": "武侠女侠水上轻功",
+      "category": "动作与冒险"
+    },
+    "youmind:10829": {
+      "title": "电影感暗黑武侠动作场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10848": {
+      "title": "丛林瀑布探秘冒险提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:10842": {
+      "title": "武侠动作场景提示词",
+      "category": "动作与冒险"
+    },
+    "youmind:10794": {
+      "title": "手绘风格 2.5D 动画",
+      "category": "动画"
+    },
+    "youmind:10760": {
+      "title": "直播水上闯关游戏节目",
+      "category": "喜剧"
+    },
+    "youmind:10786": {
+      "title": "追逐太空阴影",
+      "category": "动作与冒险"
+    },
+    "youmind:10758": {
+      "title": "华尔街“子弹时间”咖啡跌落",
+      "category": "运镜与特效"
+    },
+    "youmind:10779": {
+      "title": "电影级暗黑奇幻女战士女王",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10764": {
+      "title": "悬崖海岸摄像机垂直攀升",
+      "category": "运镜与特效"
+    },
+    "youmind:10776": {
+      "title": "《巫师》风格魔法工坊场景改造",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10775": {
+      "title": "高中教室动作序列",
+      "category": "动作与冒险"
+    },
+    "youmind:10768": {
+      "title": "火山爆发科学实验视频",
+      "category": "纪实与旅行"
+    },
+    "youmind:10781": {
+      "title": "1989 年柏林街头档案视频",
+      "category": "纪实与旅行"
+    },
+    "youmind:10773": {
+      "title": "Blender 巫师工坊电影感工作坊",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10765": {
+      "title": "野生动物纪录片雨林动物",
+      "category": "纪实与旅行"
+    },
+    "youmind:10763": {
+      "title": "Blender 到 PixVerse 的汽车追逐工作流",
+      "category": "运镜与特效"
+    },
+    "youmind:10771": {
+      "title": "巫师工坊改造",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10778": {
+      "title": "野生动物纪录片镜头序列",
+      "category": "纪实与旅行"
+    },
+    "youmind:10762": {
+      "title": "GTA 风格电影级汽车追逐",
+      "category": "动作与冒险"
+    },
+    "youmind:10788": {
+      "title": "毯子下的神秘虚空",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:10759": {
+      "title": "好莱坞大片风格：SUV 巷道追逐",
+      "category": "动作与冒险"
+    },
+    "youmind:10729": {
+      "title": "冰龙骑士电影级画面",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10710": {
+      "title": "月球铁路科幻奇旅",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10706": {
+      "title": "魔法森林中的精灵少女",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10766": {
+      "title": "中世纪奇幻女巫与水龙卷",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10718": {
+      "title": "20 世纪 90 年代曼哈顿电影感街景",
+      "category": "生活与 UGC"
+    },
+    "youmind:10790": {
+      "title": "Silent Blade Ninja Battle",
+      "category": "动作与冒险"
+    },
+    "youmind:10700": {
+      "title": "电影级多角度视频剪辑",
+      "category": "运镜与特效"
+    },
+    "youmind:10735": {
+      "title": "20 世纪 90 年代日本夏日祭",
+      "category": "生活与 UGC"
+    },
+    "youmind:10784": {
+      "title": "微观晨露世界",
+      "category": "运镜与特效"
+    },
+    "youmind:10723": {
+      "title": "香蕉树生长延时摄影",
+      "category": "运镜与特效"
+    },
+    "youmind:10732": {
+      "title": "真人实拍风格打斗序列",
+      "category": "动作与冒险"
+    },
+    "youmind:10783": {
+      "title": "《复仇者联盟：秘密战争》旺达对决惊奇队长",
+      "category": "动作与冒险"
+    },
+    "youmind:10709": {
+      "title": "真人转漫画 VFX 特效变换",
+      "category": "运镜与特效"
+    },
+    "youmind:10737": {
+      "title": "史诗级奇幻战斗场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10713": {
+      "title": "3D 机械师车库动画",
+      "category": "动画"
+    },
+    "youmind:10736": {
+      "title": "维多利亚时代伦敦动漫场景",
+      "category": "动画"
+    },
+    "youmind:10716": {
+      "title": "芭蕾舞室舞蹈喜剧",
+      "category": "喜剧"
+    },
+    "youmind:10711": {
+      "title": "钢琴键波动机制",
+      "category": "音乐与表演"
+    },
+    "youmind:10728": {
+      "title": "日本超自然铁路悬疑",
+      "category": "恐怖与悬疑"
+    },
+    "youmind:10712": {
+      "title": "水獭与奇幻生物在森林中的友谊",
+      "category": "动画"
+    },
+    "youmind:10734": {
+      "title": "动漫风格泳池派对视频片段",
+      "category": "动画"
+    },
+    "youmind:10721": {
+      "title": "冰冻红酒泼洒电影感视频",
+      "category": "运镜与特效"
+    },
+    "youmind:10671": {
+      "title": "电影级 3D CGI 收藏品渲染",
+      "category": "运镜与特效"
+    },
+    "youmind:10630": {
+      "title": "女性情绪转变序列",
+      "category": "运镜与特效"
+    },
+    "youmind:10622": {
+      "title": "超写实水上乐园“一镜到底”挑战",
+      "category": "生活与 UGC"
+    },
+    "youmind:10731": {
+      "title": "奇幻微缩糖果花园",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10636": {
+      "title": "巨型 Mentos 火山喷发纪录片",
+      "category": "生活与 UGC"
+    },
+    "youmind:10638": {
+      "title": "咖啡馆分手情感场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:10641": {
+      "title": "电影感拱门互动",
+      "category": "叙事与剧情"
+    },
+    "youmind:10670": {
+      "title": "郁郁葱葱的热带丛林岛屿动漫片段",
+      "category": "动画"
+    },
+    "youmind:10645": {
+      "title": "逆向雪林运动",
+      "category": "运镜与特效"
+    },
+    "youmind:10653": {
+      "title": "宇宙冥想分形门户",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10643": {
+      "title": "超写实城市时尚电影感摄影",
+      "category": "生活与 UGC"
+    },
+    "youmind:10651": {
+      "title": "雨夜街头漫步",
+      "category": "生活与 UGC"
+    },
+    "youmind:10642": {
+      "title": "云端漂浮的电影感奇幻村庄",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10580": {
+      "title": "1989 年柏林街头档案影像",
+      "category": "纪实与旅行"
+    },
+    "youmind:10548": {
+      "title": "《小森林》乡村烹饪",
+      "category": "美食"
+    },
+    "youmind:10585": {
+      "title": "爬行动物饲养箱喂食事故",
+      "category": "纪实与旅行"
+    },
+    "youmind:10667": {
+      "title": "彩虹之路奇幻滑轮手",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10647": {
+      "title": "1990 年巴黎档案 Vlog",
+      "category": "纪实与旅行"
+    },
+    "youmind:10574": {
+      "title": "幼儿与白龙的奇幻场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10571": {
+      "title": "河豚狗视频动画",
+      "category": "动画"
+    },
+    "youmind:10569": {
+      "title": "1955 年法国城市新闻短片",
+      "category": "纪实与旅行"
+    },
+    "youmind:10577": {
+      "title": "羊角面包烘焙延时摄影",
+      "category": "美食"
+    },
+    "youmind:10562": {
+      "title": "赛博武侠“灵魂出窍”场景",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10591": {
+      "title": "纣王宫殿剧情场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:10590": {
+      "title": "面包店清晨电影感视频",
+      "category": "美食"
+    },
+    "youmind:10516": {
+      "title": "迷雾森林无人机航拍",
+      "category": "运镜与特效"
+    },
+    "youmind:10527": {
+      "title": "电影级古风宫廷风暴场景",
+      "category": "叙事与剧情"
+    },
+    "youmind:10522": {
+      "title": "首尔 DV 家庭录像风格",
+      "category": "生活与 UGC"
+    },
+    "youmind:10521": {
+      "title": "动漫风格汉堡烹饪之旅",
+      "category": "美食"
+    },
+    "youmind:10476": {
+      "title": "身着宋制汉服的中国成年女性",
+      "category": "音乐与表演"
+    },
+    "youmind:10460": {
+      "title": "宇宙演化纪录片",
+      "category": "纪实与旅行"
+    },
+    "youmind:10473": {
+      "title": "电影级水下鲸鱼邂逅",
+      "category": "纪实与旅行"
+    },
+    "youmind:10458": {
+      "title": "毛茸茸小兔电影感动画",
+      "category": "动画"
+    },
+    "youmind:10444": {
+      "title": "电影级动漫瞬移战斗",
+      "category": "动作与冒险"
+    },
+    "youmind:10466": {
+      "title": "选择性慢动作城市舞者",
+      "category": "运镜与特效"
+    },
+    "youmind:10477": {
+      "title": "日本游戏厅浪漫场景提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:10468": {
+      "title": "土耳其冰淇淋恶作剧视频",
+      "category": "喜剧"
+    },
+    "youmind:10427": {
+      "title": "日本街头生活片段跑腿",
+      "category": "生活与 UGC"
+    },
+    "youmind:10420": {
+      "title": "动漫冰雪魔法对决",
+      "category": "动作与冒险"
+    },
+    "youmind:10416": {
+      "title": "可爱圆润的小奶猫",
+      "category": "动画"
+    },
+    "youmind:10417": {
+      "title": "电影级武侠奇幻战斗",
+      "category": "动作与冒险"
+    },
+    "youmind:10419": {
+      "title": "春日午后大学教室场景",
+      "category": "生活与 UGC"
+    },
+    "youmind:10422": {
+      "title": "首尔街区家庭录像",
+      "category": "生活与 UGC"
+    },
+    "youmind:10399": {
+      "title": "复古蒸汽火车乡村电影感画面",
+      "category": "其他"
+    },
+    "youmind:10347": {
+      "title": "釜山情侣旅行 Vlog",
+      "category": "生活与 UGC"
+    },
+    "youmind:10379": {
+      "title": "紧急飞机驾驶舱行动",
+      "category": "动作与冒险"
+    },
+    "youmind:10346": {
+      "title": "拥有感知力的图书馆书籍",
+      "category": "运镜与特效"
+    },
+    "youmind:10350": {
+      "title": "猫咪阳台安全项目",
+      "category": "动作与冒险"
+    },
+    "youmind:10370": {
+      "title": "猫咪对战 UFC 选手的缠斗",
+      "category": "喜剧"
+    },
+    "youmind:10304": {
+      "title": "奢华奇幻珠宝制作",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10308": {
+      "title": "中国古镇旅行电影",
+      "category": "其他"
+    },
+    "youmind:10381": {
+      "title": "东方武侠：凤凰与虎之战",
+      "category": "奇幻与科幻"
+    },
+    "youmind:10334": {
+      "title": "黑豹刺客的复仇",
+      "category": "动作与冒险"
+    },
+    "youmind:10310": {
+      "title": "湿润城市街道的红灯倒影",
+      "category": "运镜与特效"
+    },
+    "youmind:10323": {
+      "title": "黑帮猫咪城市街头风",
+      "category": "喜剧"
+    },
+    "youmind:10325": {
+      "title": "情绪化哭泣女孩手持镜头",
+      "category": "叙事与剧情"
+    },
+    "youmind:10333": {
+      "title": "动漫魔法学院巨龙之战",
+      "category": "动画"
+    },
+    "youmind:10263": {
+      "title": "电影感城市漫步第一视角",
+      "category": "音乐与表演"
+    },
+    "youmind:10330": {
+      "title": "韩国快递员电影感视频提示词",
+      "category": "叙事与剧情"
+    },
+    "youmind:10274": {
+      "title": "电影感旅行时尚短片",
+      "category": "生活与 UGC"
+    }
+  }
+}

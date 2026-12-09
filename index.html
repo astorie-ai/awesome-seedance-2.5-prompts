@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A browsable library of published Seedance 2.5 video prompt references.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://s3.astorie.ai/seedance-2.5/; media-src https://s3.astorie.ai/seedance-2.5/; object-src 'none'; base-uri 'none'">
+  <title>Seedance 2.5 Prompt Library</title>
+  <link rel="stylesheet" href="assets/gallery.css">
+  <script type="module" src="assets/gallery.js"></script>
+</head>
+<body>
+  <header class="site-header layout">
+    <a class="wordmark" href="./">Astorie<span> / </span>Seedance 2.5</a>
+    <nav aria-label="Language">
+      <a id="english-link" href="?lang=en" lang="en" hreflang="en" aria-current="true">English</a>
+      <a id="chinese-link" href="?lang=zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+    </nav>
+  </header>
+  <main class="layout">
+    <section class="intro" aria-labelledby="heading">
+      <h1 id="heading">Seedance 2.5 Prompt Library</h1>
+      <p id="description">Browse community video prompts by topic, creator, or title.</p>
+    </section>
+    <div class="filters">
+      <label>
+        <span id="search-label">Search cases</span>
+        <input id="search" type="search" placeholder="Search by title or creator">
+      </label>
+      <label>
+        <span id="collection-label">Collection</span>
+        <select id="collection"><option value="primary">Seedance 2.5</option><option value="archive">Historical references</option></select>
+      </label>
+      <label>
+        <span id="filter-label">Topic</span>
+        <select id="topic"><option value="">All topics</option></select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count" role="status">Loading cases…</p>
+    <div class="case-grid" id="cases"></div>
+    <div class="pagination" id="pagination" hidden>
+      <button type="button" id="previous">Previous</button>
+      <span id="page-number"></span>
+      <button type="button" id="next">Next</button>
+    </div>
+  </main>
+  <footer class="layout footer">
+    <a id="repository" href="https://github.com/astorie-ai/awesome-seedance-2.5-prompts">GitHub repository</a>
+    <a href="catalog.csv">CSV</a>
+    <a href="catalog.json">JSON</a>
+  </footer>
+  <dialog id="case-dialog" aria-labelledby="case-title">
+    <form method="dialog" class="dialog-controls"><button id="dialog-close">Close</button></form>
+    <div class="detail">
+      <p id="case-category" class="tag"></p>
+      <h2 id="case-title"></h2>
+      <p id="case-credit" class="case-credit"></p>
+      <div id="case-media"></div>
+      <a id="case-source" rel="noopener" target="_blank">View prompt source</a>
+    </div>
+  </dialog>
+</body>
+</html>
