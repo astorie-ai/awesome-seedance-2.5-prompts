@@ -1,48 +1,53 @@
 # Awesome Seedance 2.5 Prompts
 
-Seedance 2.5 视频提示词库。直接复制原创中英双语示例，或通过案例索引查看原作者的提示词。
+1,000 个实际来源案例，另有 174 个历史参考。按来源发布日期倒序排列，通过条目链接打开原提示词。
 
-A bilingual video-prompt library with copy-ready originals and links to community case studies.
+1,000 source-linked prompt cases and 174 historical references. Open each case to read the original prompt.
 
-[原创提示词 · Original prompts](#original-prompts) · [来源案例 · Source cases](#source-cases) · [JSON catalog](catalog.json)
+来源日期 / Source dates **2026-09-03–2026-12-04**
 
-## Original prompts
+[JSON](catalog.json) · [CSV](catalog.csv) · [历史参考 / Historical references](cases/historical.md)
 
-原创示例由 Gemini 4 Neon 辅助编写，尚未在 Seedance 2.5 中渲染。时长和画幅为建议设置。有参考图要求的条目请先上传自己的素材。
+## Seedance 2.5 案例
 
-Gemini 4 Neon assisted with authoring. Render results are pending. Aspect ratios and durations are suggested settings. Supply your own reference image for image-to-video.
+- [0001–0100](cases/01.md)
+- [0101–0200](cases/02.md)
+- [0201–0300](cases/03.md)
+- [0301–0400](cases/04.md)
+- [0401–0500](cases/05.md)
+- [0501–0600](cases/06.md)
+- [0601–0700](cases/07.md)
+- [0701–0800](cases/08.md)
+- [0801–0900](cases/09.md)
+- [0901–1000](cases/10.md)
 
-| Prompt | Mode | Aspect | Suggested duration |
-| --- | --- | --- | --- |
-| [折叠亚麻灯具展示 · Folded Linen Lamp Reveal](prompts/linen-product-reveal.md) | text-to-video | 16:9 | 8 s |
-| [便携雨伞实拍演示 · Compact Umbrella Rain Demo](prompts/commuter-ugc.md) | text-to-video | 9:16 | 8 s |
-| [车站售票亭钥匙扣交接 · Railway Kiosk Keyring Handoff](prompts/key-handoff.md) | text-to-video | 16:9 | 12 s |
-| [陶轮到路灯水洼匹配剪辑 · Potter's Wheel to Streetlamp Puddle](prompts/pottery-match-cut.md) | text-to-video | 16:9 | 8 s |
-| [参考图列车窗外掠过风景 · Passing Terrain from Train Window](prompts/train-window-reference.md) | image-to-video | 16:9 | 8 s |
-| [彩绘玻璃工坊第一视角穿行 · Stained-Glass Workshop FPV Glide](prompts/glass-workshop-fpv.md) | text-to-video | 16:9 | 12 s |
-| [折纸明月升起纸艺小镇 · Paper Moon Over Cardstock Town](prompts/paper-moon-animation.md) | text-to-video | 16:9 | 8 s |
-| [水壶陶瓷与雨声节奏剪辑 · Kettle, Ceramic, and Rain Edit](prompts/kitchen-audio-beats.md) | text-to-video | 9:16 | 12 s |
+按日期浏览上述分页，也可以通过 CSV 筛选主题。主题由 Neon 辅助标注，标题优先使用详情页标题，其余从来源链接的 slug 整理。
 
-## Source cases
+| 主题 / Topic | 案例 / Cases |
+| --- | ---: |
+| 动作与冒险 / Action and adventure | 214 |
+| 奇幻与科幻 / Fantasy and sci-fi | 191 |
+| 动画 / Animation | 115 |
+| 喜剧 / Comedy | 80 |
+| 生活与 UGC / Lifestyle and UGC | 79 |
+| 运镜与特效 / Camera and VFX | 75 |
+| 叙事与剧情 / Drama | 57 |
+| 恐怖与悬疑 / Horror and suspense | 45 |
+| 其他 / Other | 44 |
+| 美食 / Food | 35 |
+| 纪实与旅行 / Documentary and travel | 30 |
+| 产品与广告 / Commercial | 26 |
+| 音乐与表演 / Music and performance | 9 |
 
-2026-12-08 核对。YouMind 条目来自 2.5 目录。EvoLink 收录较早的案例，供改写时参考。通过条目的出处查看原提示词和媒体。
+YouMind 的 Seedance 2.5 目录提供全部主索引条目。其中 1000 条另行核对了详情页的模型标签。通过来源链接查看原提示词与视频。
 
-Checked on 2026-12-08. YouMind lists these cases under 2.5. EvoLink includes historical examples for adaptation. Follow the source links for original prompts and media.
+All main entries appeared in the YouMind Seedance 2.5 catalog. The model label was also checked on 1000 detail pages. Topic tags were assigned with Neon. Titles use page headings where available and URL slugs otherwise.
 
-| Date | Collection | Technique · 技巧 | Creator and source |
-| --- | --- | --- | --- |
-| 2026-12-04 | YouMind | 微缩场景的近景叙事 · Macro storytelling with miniature sets | [@WasifAI](https://youmind.com/zh-CN/video-prompts/miniature-christmas-animation-14214) |
-| 2026-12-04 | YouMind | 手绘角色与写实环境的混合 · Mixed-media character and environment | [@Synthia](https://youmind.com/zh-CN/video-prompts/tiny-chef-giant-kitchen-animation-14211) |
-| 2026-12-04 | YouMind | 喜剧片段之间的动作衔接 · Continuity between comedy clips | [@Meem](https://youmind.com/zh-CN/video-prompts/rainy-paris-deadpan-comedy-14213) |
-| 2026-12-04 | YouMind | 竖屏动画里的夜景调度 · Staging a warm night scene in vertical animation | [@Abkr Sadiq &#124; AI](https://youmind.com/zh-CN/video-prompts/pixar-starry-night-story-14217) |
-| 2026-12-04 | YouMind | 大教堂内部的氛围布光 · Atmospheric lighting in a cathedral interior | [@Sᴀɪʀᴀ](https://youmind.com/zh-CN/video-prompts/holy-warrior-nun-demon-battle-14212) |
-| 2026-12-03 | YouMind | 竖屏家庭动画叙事 · Vertical animated family storytelling | [@Abkr Sadiq &#124; AI](https://youmind.com/zh-CN/video-prompts/pixar-family-road-trip-14216) |
-| 2026-12-03 | YouMind | 动物动作的喜剧节奏 · Comic timing in animal motion | [@Meem](https://youmind.com/zh-CN/video-prompts/coyote-roadrunner-slapsick-14215) |
-| 2026-11-28 | YouMind | 跟拍场景中的小型运动物体 · Following a small object through a scene | [@Eesha](https://youmind.com/zh-CN/video-prompts/dubai-dart-chase-sequence-14200) |
-| 2026-04-17 | EvoLink | 用产品参考图约束鞋类镜头 · Product references for footwear shots | [@ShamsAmin56](https://x.com/ShamsAmin56/status/2045084636695650511) |
-| 2026-04-17 | EvoLink | 行李产品蒙太奇的节奏 · Story beats for a luggage montage | [@ChaseAIx](https://x.com/ChaseAIx/status/2045080469533057252) |
-| 2026-04-17 | EvoLink | 让同一主体穿过多个环境 · Moving one subject through several environments | [@lukasersil](https://x.com/lukasersil/status/2045070342553493833) |
-| 2026-04-17 | EvoLink | 用分镜组织日出场景 · Sunrise sequence as a storyboard | [@MrDasOnX](https://x.com/MrDasOnX/status/2045065813628186733) |
-| 2026-04-17 | EvoLink | 餐厅戏的走位与反应镜头 · Blocking and reaction shots in a restaurant | [@Lighterkissan33](https://x.com/Lighterkissan33/status/2045023927412637712) |
+历史参考 / Historical references · Astorie 19 · EvoLink 155
 
-[YouMind Seedance 2.5](https://youmind.com/zh-CN/seedance-2-5-prompts) · [EvoLink Seedance 2.5](https://github.com/Evolink-AI/awesome-seedance-2.5-prompts) · [Astorie Seedance 2.0](https://github.com/astorie-ai/awesome-seedance-2-prompt)
+## 来源 / Sources
+
+- [YouMind Seedance 2.5](https://youmind.com/zh-CN/seedance-2-5-prompts)
+- [EvoLink Seedance collection](https://github.com/Evolink-AI/awesome-seedance-2.5-prompts)
+- [Astorie Seedance 2.0](https://github.com/astorie-ai/awesome-seedance-2-prompt)
+- [Martini Art Seedance 2.0](https://github.com/MartiniArt/awesome-seedance-2-prompt)
