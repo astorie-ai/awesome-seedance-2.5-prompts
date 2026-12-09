@@ -52,11 +52,20 @@ function displayTopic(item) {
   return locale.topics[item.topic] ?? item.category;
 }
 
-function videoUrl(item) {
-  const key = media.cases[item.id]?.key;
-  const expectedKey = `videos/${item.id.replace(':', '-')}.mp4`;
-  if (media.baseUrl !== mediaBase || key !== expectedKey) return null;
-  return new URL(expectedKey, mediaBase).href;
+function caseClips(item) {
+  if (media.baseUrl !== mediaBase) return [];
+  const record = media.cases[item.id];
+  if (!record) return [];
+  const prefix = item.id.replace(':', '-');
+  const videoPattern = new RegExp(`^videos/${prefix}(?:-[0-9]+)?\\.mp4$`);
+  const variants = Array.isArray(record.clips) ? record.clips : [record];
+  return variants.filter(clip => videoPattern.test(clip.key)).map(clip => {
+    const poster = clip.key.replace(/^videos\//, 'posters/').replace(/\.mp4$/, '.jpg');
+    return {
+      video: new URL(clip.key, mediaBase).href,
+      poster: clip.poster === poster ? new URL(poster, mediaBase).href : null,
+    };
+  });
 }
 
 function newNode(tag, text, className) {
@@ -72,7 +81,8 @@ function displayCredit(item) {
 
 function makeCard(item) {
   const card = newNode('article', '', 'case-card');
-  const action = newNode('button', phrase(videoUrl(item) ? 'watch' : 'openCase'), 'case-action');
+  const clips = caseClips(item);
+  const action = newNode('button', phrase(clips.length ? 'watch' : 'openCase'), 'case-action');
   action.type = 'button';
   action.setAttribute('aria-label', `${action.textContent}: ${displayTitle(item)}`);
   action.addEventListener('click', () => {
@@ -80,6 +90,16 @@ function makeCard(item) {
     if (window.location.hash.slice(1) === item.id) openCase(item);
     else window.location.hash = item.id;
   });
+  if (clips[0]?.poster) {
+    const image = document.createElement('img');
+    image.className = 'case-poster';
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.addEventListener('error', () => image.remove(), { once: true });
+    image.src = clips[0].poster;
+    card.append(image);
+  }
   card.append(
     newNode('p', displayTopic(item), 'tag'),
     newNode('h2', displayTitle(item)),
@@ -119,16 +139,24 @@ function openCase(item) {
   elements['case-category'].textContent = displayTopic(item);
   elements['case-credit'].textContent = displayCredit(item);
   elements['case-source'].href = item.source_url;
-  const source = videoUrl(item);
-  if (source) {
-    const video = document.createElement('video');
-    video.controls = true;
-    video.playsInline = true;
-    video.preload = 'metadata';
-    video.setAttribute('aria-label', displayTitle(item));
-    video.addEventListener('error', () => mediaStatus('videoError'), { once: true });
-    video.src = source;
-    elements['case-media'].replaceChildren(video);
+  const clips = caseClips(item);
+  if (clips.length) {
+    const players = clips.map((clip, index) => {
+      const player = newNode('section', '', 'clip');
+      const video = document.createElement('video');
+      const clipTitle = clips.length > 1 ? phrase('clipNumber', { number: index + 1 }) : displayTitle(item);
+      if (clips.length > 1) player.append(newNode('h3', clipTitle));
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = 'none';
+      video.setAttribute('aria-label', clipTitle);
+      video.addEventListener('error', () => video.replaceWith(newNode('p', phrase('videoError'), 'media-status')), { once: true });
+      if (clip.poster) video.poster = clip.poster;
+      video.src = clip.video;
+      player.append(video);
+      return player;
+    });
+    elements['case-media'].replaceChildren(...players);
   } else {
     mediaStatus('videoUnavailable');
   }

@@ -1,4 +1,93 @@
 {
   "baseUrl": "https://s3.astorie.ai/seedance-2.5/",
-  "cases": {}
+  "cases": {
+    "youmind:14195": {
+      "clips": [
+        {
+          "key": "videos/youmind-14195-01.mp4",
+          "poster": "posters/youmind-14195-01.jpg"
+        }
+      ]
+    },
+    "youmind:14198": {
+      "clips": [
+        {
+          "key": "videos/youmind-14198-01.mp4",
+          "poster": "posters/youmind-14198-01.jpg"
+        }
+      ]
+    },
+    "youmind:14199": {
+      "clips": [
+        {
+          "key": "videos/youmind-14199-01.mp4",
+          "poster": "posters/youmind-14199-01.jpg"
+        }
+      ]
+    },
+    "youmind:14200": {
+      "clips": [
+        {
+          "key": "videos/youmind-14200-01.mp4",
+          "poster": "posters/youmind-14200-01.jpg"
+        }
+      ]
+    },
+    "youmind:14211": {
+      "clips": [
+        {
+          "key": "videos/youmind-14211-01.mp4",
+          "poster": "posters/youmind-14211-01.jpg"
+        }
+      ]
+    },
+    "youmind:14212": {
+      "clips": [
+        {
+          "key": "videos/youmind-14212-01.mp4",
+          "poster": "posters/youmind-14212-01.jpg"
+        }
+      ]
+    },
+    "youmind:14213": {
+      "clips": [
+        {
+          "key": "videos/youmind-14213-01.mp4",
+          "poster": "posters/youmind-14213-01.jpg"
+        }
+      ]
+    },
+    "youmind:14214": {
+      "clips": [
+        {
+          "key": "videos/youmind-14214-01.mp4",
+          "poster": "posters/youmind-14214-01.jpg"
+        }
+      ]
+    },
+    "youmind:14215": {
+      "clips": [
+        {
+          "key": "videos/youmind-14215-01.mp4",
+          "poster": "posters/youmind-14215-01.jpg"
+        }
+      ]
+    },
+    "youmind:14216": {
+      "clips": [
+        {
+          "key": "videos/youmind-14216-01.mp4",
+          "poster": "posters/youmind-14216-01.jpg"
+        }
+      ]
+    },
+    "youmind:14217": {
+      "clips": [
+        {
+          "key": "videos/youmind-14217-01.mp4",
+          "poster": "posters/youmind-14217-01.jpg"
+        }
+      ]
+    }
+  }
 }

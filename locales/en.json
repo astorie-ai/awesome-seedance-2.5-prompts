@@ -53,6 +53,7 @@
     "historicalCounts": "Historical references include {EvoLink} from EvoLink and {Astorie} from Astorie and Martini Art.",
     "collectionLabel": "Collection",
     "primaryCollection": "Seedance 2.5",
-    "archiveCollection": "Historical references"
+    "archiveCollection": "Historical references",
+    "clipNumber": "Clip {number}"
   }
 }

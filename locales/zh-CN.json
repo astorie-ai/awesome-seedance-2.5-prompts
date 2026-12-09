@@ -64,7 +64,8 @@
     "historicalCounts": "历史参考包括 EvoLink 的 {EvoLink} 条，以及 Astorie 和 Martini Art 旧库的 {Astorie} 条。",
     "collectionLabel": "合集",
     "primaryCollection": "Seedance 2.5",
-    "archiveCollection": "历史参考"
+    "archiveCollection": "历史参考",
+    "clipNumber": "片段 {number}"
   },
   "cases": {
     "youmind:14217": {
