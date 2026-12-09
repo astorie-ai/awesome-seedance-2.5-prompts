@@ -78,6 +78,10 @@ function displayCredit(item) {
   return [item.creator, item.date].filter(Boolean).join(' · ');
 }
 
+function caseFragment(id) {
+  return id.replace(/^case-/, 'astorie-');
+}
+
 function makeCard(item) {
   const card = newNode('article', '', 'case-card');
   const clips = caseClips(item);
@@ -86,8 +90,9 @@ function makeCard(item) {
   action.setAttribute('aria-label', `${action.textContent}: ${displayTitle(item)}`);
   action.addEventListener('click', () => {
     lastTrigger = action;
-    if (window.location.hash.slice(1) === item.id) openCase(item);
-    else window.location.hash = item.id;
+    const fragment = caseFragment(item.id);
+    if (window.location.hash.slice(1) === fragment) openCase(item);
+    else window.location.hash = fragment;
   });
   if (clips[0]?.poster) {
     const image = document.createElement('img');
@@ -164,12 +169,13 @@ function openCase(item) {
 function openFromHash() {
   const fragment = window.location.hash.slice(1);
   const legacy = fragment.match(/^[a-z]+:([0-9]+)$/i);
-  const currentId = legacy ? `case-${legacy[1]}` : fragment;
+  const currentId = legacy ? `case-${legacy[1]}` : fragment.replace(/^astorie-/, 'case-');
   const archiveId = legacy ? `archive-${legacy[1]}` : fragment;
   const item = catalog.cases.find(entry => entry.id === currentId)
     ?? catalog.historical_references.find(entry => entry.id === archiveId);
   if (item) {
-    if (legacy) history.replaceState(null, '', `#${item.id}`);
+    const canonical = caseFragment(item.id);
+    if (canonical !== fragment) history.replaceState(null, '', `#${canonical}`);
     if (item.id.startsWith('archive-') && elements.collection.value !== 'archive') {
       elements.collection.value = 'archive';
       page = 1;

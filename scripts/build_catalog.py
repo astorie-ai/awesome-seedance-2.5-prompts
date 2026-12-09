@@ -71,7 +71,8 @@ def write_case_pages(entries, historical, config):
         heading = config["strings"]["casePagesTitle"].format(start=offset + 1, end=min(offset + 100, len(entries)))
         lines = [f"# {heading}", "", links, "", config["strings"]["caseTable"], "| --- | --- | --- | --- |"]
         for row in entries[offset:offset + 100]:
-            case_link = f'{GALLERY}{config["query"]}#{row["id"]}'
+            fragment = row["id"].replace("case-", "astorie-", 1)
+            case_link = f'{GALLERY}{config["query"]}#{fragment}'
             lines.append(f'| {row["date"]} | [{clean_cell(row["title"])}]({case_link}) | '
                          f'{clean_cell(row["creator"])} | {clean_cell(row["category"])} |')
         path.write_text("\n".join(lines) + "\n", encoding="utf-8")
